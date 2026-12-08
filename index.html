@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reparar con palabras · Índice digital</title>
+<meta name="description" content="Animaciones, videos y recursos de cada capítulo del libro Reparar con palabras. Justicia restaurativa para la escuela primaria en La Paz, de Lola Colque Jiménez.">
+<meta name="author" content="Lola Colque Jiménez">
+<meta name="theme-color" content="#14315c">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Reparar con palabras · Índice digital">
+<meta property="og:description" content="Justicia restaurativa para la escuela primaria en La Paz. Animaciones, videos y recursos para cada capítulo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231f4d86'/%3E%3Cpath d='M12 40c8-10 14 6 20-4s12 4 20-6' stroke='%23ffcc55' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2333;--muted:#5a6476;--bg:#f7f3ea;--paper:#fffdf8;--card:#ffffff;--line:#e7e0d1;--gold:#E0A526;--navy:#14315c;--shadow:0 1px 2px rgba(20,30,50,.06),0 8px 24px rgba(20,30,50,.08);--serif:"Fraunces","Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ece8df;--muted:#aab2c0;--bg:#10151f;--paper:#161d2a;--card:#1b2333;--line:#2a3446;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35)}}
+:root[data-theme=dark]{--ink:#ece8df;--muted:#aab2c0;--bg:#10151f;--paper:#161d2a;--card:#1b2333;--line:#2a3446;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{max-width:100%;display:block}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;border-radius:8px;z-index:99}.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+/* barra superior */
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:10px clamp(12px,3vw,28px);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:18px;white-space:nowrap}
+.brand i{width:30px;height:30px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231f4d86'/%3E%3Cpath d='M12 40c8-10 14 6 20-4s12 4 20-6' stroke='%23ffcc55' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/cover}
+.search{margin-left:auto;position:relative;flex:0 1 300px}
+.search input{width:100%;font:inherit;font-size:15px;padding:9px 12px 9px 36px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted)}
+.iconbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;width:38px;height:38px;display:grid;place-items:center;cursor:pointer;font-size:16px}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--gold);width:0;z-index:60;transition:width .1s}
+/* portada */
+.hero{position:relative;color:#fff;min-height:min(78vh,640px);display:flex;align-items:flex-start;overflow:hidden;background:linear-gradient(#0f2a52,#1a4278)}
+.hero-art{position:absolute;inset:0;width:100%;height:100%}
+.hero .thread{animation:sew 14s linear infinite}@keyframes sew{to{stroke-dashoffset:-400}}
+.hero-in{position:relative;max-width:1120px;margin:0 auto;padding:clamp(48px,9vh,96px) clamp(18px,4vw,32px) 220px;width:100%}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#ffd77e;border:1px solid rgba(255,215,126,.5);padding:4px 12px;border-radius:999px;margin:0 0 18px}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(44px,8vw,92px);line-height:.98;margin:0 0 16px;letter-spacing:-.01em;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.6vw,26px);margin:0 0 10px;opacity:.95;max-width:30ch}
+.hero .author{font-size:17px;margin:0 0 28px;opacity:.9}.hero .author b{font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.solid{background:var(--gold);color:#1b1405}.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+/* contenido */
+main{max-width:1120px;margin:0 auto;padding:0 clamp(14px,3vw,28px) 60px}
+.welcome{position:relative;margin:-120px auto 40px;background:var(--paper);border-radius:22px;box-shadow:var(--shadow);padding:clamp(20px,3.5vw,36px);border:1px solid var(--line)}
+.welcome h2{font-family:var(--serif);font-size:clamp(24px,3vw,32px);margin:0 0 8px}.welcome>p{color:var(--muted);margin:0 0 22px;max-width:70ch}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 58px;position:relative;font-size:15.5px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-family:var(--serif)}
+.steps b{display:block;font-size:16px}
+.sectitle{font-family:var(--serif);font-size:clamp(24px,3vw,30px);margin:48px 0 6px}.seclead{color:var(--muted);margin:0 0 18px}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.role{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.role .ri{font-size:26px}.role h3{font-size:16px;margin:6px 0 4px}.role p{margin:0 0 6px;font-size:15px}.role p a{color:var(--navy);font-weight:600}.role small{color:var(--muted);font-size:13.5px;line-height:1.45;display:block}
+:root[data-theme=dark] .role p a{color:#9fc3ff}
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.tocpart{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--p);border-radius:16px;padding:14px}
+.tocpart h3{font-family:var(--serif);font-size:17px;margin:0 0 10px;line-height:1.3}.tocpart h3 span{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--p);font-weight:700}
+:root[data-theme=dark] .tocpart h3 span{filter:brightness(1.6)}
+.tocpart a{display:flex;gap:10px;align-items:center;padding:8px;border-radius:10px;text-decoration:none;font-size:15px;line-height:1.3}
+.tocpart a:hover{background:color-mix(in srgb,var(--c) 10%,transparent)}
+.tocpart b{flex:none;width:28px;height:28px;border-radius:8px;background:var(--c);color:#fff;display:grid;place-items:center;font-size:14px}
+/* partes y capítulos */
+.part{margin-top:64px}
+.part-head{display:flex;gap:18px;align-items:center;padding:22px;border-radius:22px;background:linear-gradient(120deg,var(--p),color-mix(in srgb,var(--p) 55%,#0f2a52));color:#fff;box-shadow:var(--shadow)}
+.part-head .roman{font-family:var(--serif);font-size:56px;line-height:1;font-weight:700;opacity:.9;min-width:64px;text-align:center}
+.part-head p{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}.part-head h2{font-family:var(--serif);margin:2px 0 4px;font-size:clamp(22px,3vw,30px);line-height:1.15}.part-head span{opacity:.9;font-size:15.5px}
+.chapter{margin:40px 0 0;padding:clamp(18px,3vw,32px);background:var(--paper);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);position:relative}
+.chapter::before{content:"";position:absolute;left:0;top:28px;bottom:28px;width:5px;border-radius:0 4px 4px 0;background:var(--c)}
+.chapter.arrived{animation:arrive 2.4s ease-out}@keyframes arrive{0%,30%{box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 45%,transparent),var(--shadow)}100%{box-shadow:var(--shadow)}}
+.chapter[hidden]{display:none}
+.ch-head{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.ch-num{flex:none;font-family:var(--serif);font-size:44px;font-weight:700;color:#fff;background:var(--c);width:72px;height:72px;border-radius:20px;display:grid;place-items:center;box-shadow:inset 0 -6px 0 rgba(0,0,0,.12)}
+.kicker{margin:0;color:var(--c);font-weight:700;text-transform:uppercase;font-size:12.5px;letter-spacing:.1em}
+:root[data-theme=dark] .kicker{filter:brightness(1.7)}
+.ch-head h3{font-family:var(--serif);margin:2px 0 0;font-size:clamp(23px,3vw,32px);line-height:1.15}
+.share{margin-left:auto;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+.share svg{width:16px;height:16px}.share.ok{background:#e6f4e7;color:#1b5e20;border-color:#bfe2c2}
+.idea{margin:0 0 16px;padding:18px 22px;border-radius:16px;background:color-mix(in srgb,var(--c) 8%,var(--card));border:1px solid color-mix(in srgb,var(--c) 22%,transparent);font-family:var(--serif);font-size:clamp(18px,2.1vw,21px);line-height:1.5}
+.idea span{display:block;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+:root[data-theme=dark] .idea span{filter:brightness(1.7)}
+.chips{list-style:none;padding:0;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 14px 8px 10px;font-size:15px;line-height:1.3}
+.chips small{display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:600}.ci{font-size:20px}
+/* reproductor */
+.player{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:8px}
+.player:focus-visible{outline-offset:2px}
+.ptop{display:flex;align-items:center;gap:10px;margin:0 2px 10px;flex-wrap:wrap}
+.tag{background:var(--c);color:#fff;border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:600}
+.atitle{font-family:var(--serif);font-size:18px}.count{margin-left:auto;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.stage{border-radius:12px;overflow:hidden;background:#fffaf2;border:1px solid var(--line)}
+.stage svg{width:100%;height:auto;display:block;font-family:var(--sans)}
+.stage svg .svg-title{font-family:var(--serif)}
+.stage:fullscreen{display:grid;place-items:center;background:#fffaf2}.stage:fullscreen svg{max-height:100vh}
+.bar{height:4px;background:var(--line);border-radius:4px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--c);transition:width .5s}
+.player .cap{min-height:78px;margin:12px 4px;font-size:17.5px;line-height:1.55}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctrl button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:9px 14px;font:inherit;font-size:15px;cursor:pointer;line-height:1}
+.ctrl .prev{transform:scaleX(1)}.ctrl .prev,.ctrl .next,.ctrl .full{width:42px;padding:9px 0}
+.ctrl .play{background:var(--c);border-color:var(--c);color:#fff;font-weight:600;padding:9px 18px}
+.ctrl .voz.on{background:#e6f4e7;color:#1b5e20;border-color:#bfe2c2}
+.dots{display:flex;gap:7px;margin-left:auto}.dot{width:12px!important;height:12px;border-radius:50%!important;padding:0!important;background:var(--line)!important;border:0!important}.dot.on{background:var(--c)!important;width:28px!important}
+.pop{animation:pop .65s cubic-bezier(.2,.8,.2,1) both}@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* tarjetas */
+h4.more{font-family:var(--serif);font-size:21px;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.media{aspect-ratio:16/9;background:#0b1220;position:relative}
+.yt{all:unset;cursor:pointer;position:absolute;inset:0;display:block;background:linear-gradient(135deg,var(--c),#0f2a52)}.yt img{width:100%;height:100%;object-fit:cover}
+.yt:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.playico{position:absolute;left:50%;top:50%;width:68px;transform:translate(-50%,-50%);transition:transform .2s}.playico path:first-child{fill:#e53935;opacity:.92}
+.yt:hover .playico{transform:translate(-50%,-50%) scale(1.08)}
+.ph{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:6px;color:#fff;background:linear-gradient(135deg,var(--c),#0f2a52);font-weight:600}.ph svg{width:52px;fill:#fff}
+.media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.docph{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:8px;text-decoration:none;color:var(--c);background:linear-gradient(135deg,color-mix(in srgb,var(--c) 85%,#000),color-mix(in srgb,var(--c) 55%,#0f2a52))}
+.docph svg{width:64px}.docph span{color:#fff;font-weight:600}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.meta{display:flex;gap:6px;flex-wrap:wrap}.kind,.badge{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+.kind{background:color-mix(in srgb,var(--c) 12%,transparent);color:var(--c)}.badge{background:#e6f4e7;color:#1b5e20}
+:root[data-theme=dark] .kind{filter:brightness(1.7)}
+.body h4{margin:0;font-size:17px;line-height:1.35}.body>p{margin:0;color:var(--muted);font-size:15px}
+.q{background:color-mix(in srgb,var(--gold) 12%,var(--card));border-left:4px solid var(--gold);padding:9px 12px;border-radius:8px;color:var(--ink)!important;font-size:15px!important}
+.q b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.ext{margin-top:auto;align-self:flex-start;color:var(--c);font-weight:600;text-decoration:none;font-size:15px;padding-top:4px}
+:root[data-theme=dark] .ext{filter:brightness(1.7)}
+.ext:hover{text-decoration:underline}
+.pager{display:flex;justify-content:space-between;margin-top:22px;padding-top:16px;border-top:1px dashed var(--line)}
+.pn{color:var(--c);font-weight:600;text-decoration:none}
+:root[data-theme=dark] .pn{filter:brightness(1.7)}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 0}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,120px);background:#1b2333;color:#fff;padding:10px 18px;border-radius:999px;font-size:15px;transition:transform .3s;z-index:70}.toast.show{transform:translate(-50%,0)}
+.arrival{display:none;max-width:1120px;margin:0 auto 0;padding:12px 16px;border-radius:14px;background:#fff6dc;color:#4d3800;border:1px solid #f1d58a;font-size:15px}
+footer{background:#0f1b30;color:#c9d2e0;margin-top:80px;padding:40px clamp(14px,3vw,28px)}
+footer .in{max-width:1120px;margin:0 auto;display:grid;gap:24px;grid-template-columns:2fr 1fr}
+footer h2{font-family:var(--serif);color:#fff;margin:0 0 6px;font-size:22px}footer p{margin:0 0 10px;font-size:14.5px;line-height:1.6}footer a{color:#ffd77e}
+.cite{background:rgba(255,255,255,.06);border-radius:12px;padding:12px 14px;font-size:14px}
+@media (max-width:720px){.brand span{display:none}.ch-head{flex-wrap:wrap}.share span{display:none}.share{padding:8px}.ch-num{width:58px;height:58px;font-size:34px}footer .in{grid-template-columns:1fr}.dots{margin-left:0;width:100%;justify-content:center}.hero-in{padding-bottom:250px}.hero-art{top:auto;bottom:0;left:auto;right:0;width:250%;height:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pop,.hero .thread,.chapter.arrived{animation:none}}
+@media print{.topbar,.player,.share,.pager,.hero-art,.search,.media,.progress{display:none!important}.hero{min-height:0;color:#000;background:none}.welcome{margin-top:0;box-shadow:none}.chapter,.part-head{box-shadow:none;break-inside:avoid}.part-head{color:#000;background:none;border:2px solid #000}body{background:#fff}}
+</style>
+</head>
+<body id="inicio">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="topbar">
+ <a class="brand" href="#inicio"><i aria-hidden="true"></i><span>Reparar con palabras</span></a>
+ <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="skip">Buscar</span><input id="q" type="search" placeholder="Buscar un tema: círculo, WhatsApp, familia…" autocomplete="off"></label>
+ <a class="iconbtn" href="#capitulos" aria-label="Ver todos los capítulos" title="Capítulos">☰</a>
+ <button class="iconbtn" id="theme" type="button" aria-label="Cambiar tema">☾</button>
+</div>
+<header class="hero">
+ <svg class="hero-art" viewBox="0 0 1200 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2a52"/><stop offset=".6" stop-color="#1f4d86"/><stop offset="1" stop-color="#e8b86a"/></linearGradient>
+<linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfdcec"/></linearGradient>
+<pattern id="aguayo" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#7a1f3d"/><path d="M0 10l10-8 10 8-10 8z" fill="#e0a526"/><path d="M20 10l10-8 10 8-10 8z" fill="#2e7d32"/><rect y="0" width="40" height="2" fill="#ef6c00"/><rect y="18" width="40" height="2" fill="#ef6c00"/></pattern></defs>
+<rect width="1200" height="420" fill="url(#sky)"/>
+<circle cx="1110" cy="90" r="38" fill="#ffd27a" opacity=".85"/>
+<path d="M0 340 L120 300 L220 320 L330 285 L450 310 L560 270 L640 292 L720 250 L800 230 L860 196 L905 222 L955 178 L1005 214 L1050 190 L1120 250 L1200 240 V420 H0Z" fill="#2c3f63" opacity=".8"/>
+<path d="M828 212 L860 196 L905 222 L955 178 L1005 214 L1050 190 L1085 222 L1060 220 L1048 206 L1010 228 L990 220 L955 196 L925 232 L905 238 L880 216 L860 214Z" fill="url(#snow)"/>
+<path d="M0 360 C200 330 380 352 600 340 S1000 326 1200 350 V420 H0Z" fill="#c98f4f"/>
+<path d="M0 380 C260 362 460 392 640 380 S980 366 1200 388 V420 H0Z" fill="#a8703c"/>
+<path class="thread" d="M60 395 C220 360 330 410 470 380 S700 350 820 388 S1060 410 1150 372" fill="none" stroke="#ffcc55" stroke-width="3.5" stroke-dasharray="12 8" stroke-linecap="round"/>
+</svg>
+ <div class="hero-in">
+  <p class="eyebrow">Índice digital · Libro 1</p>
+  <h1>Reparar<br>con palabras</h1>
+  <p class="sub">Justicia restaurativa para la escuela primaria en La Paz</p>
+  <p class="author"><b>Lola Colque Jiménez</b> · La Paz, 2026</p>
+  <div class="cta"><a class="btn solid" href="#cap0">Empezar por el capítulo 0 →</a><a class="btn ghost" href="#capitulos">Ver los 13 capítulos</a></div>
+ </div>
+</header>
+<main id="contenido">
+ <section class="welcome" aria-labelledby="bienvenida">
+  <h2 id="bienvenida">Del libro a la pantalla, y de vuelta al aula</h2>
+  <p>Cada código QR del libro lo trae directamente a su capítulo. Allí encontrará una animación propia que explica el esquema central, videos y recursos para ampliar y una pregunta para pensar. Todo sirve para reuniones de maestros, talleres con familias y la formación personal.</p>
+  <ol class="steps">
+   <li><b>Escanee el QR</b>Con la cámara del celular, en la primera página del capítulo.</li>
+   <li><b>Mire la animación</b>Pulse «Reproducir» o active la narración en voz alta.</li>
+   <li><b>Amplíe con videos</b>Se cargan solo al pulsarlos, para ahorrar datos.</li>
+   <li><b>Converse</b>Use la pregunta «Para pensar» en su reunión o taller.</li>
+  </ol>
+ </section>
+ <h2 class="sectitle">¿Por dónde empiezo?</h2>
+ <p class="seclead">Rutas de lectura según el lugar que usted ocupa en la escuela.</p>
+ <div class="roles"><div class="role"><span class="ri" aria-hidden="true">🏫</span><h3>Directora o director</h3><p>Empiece por <a href="#cap3">cap. 3</a> y <a href="#cap10">cap. 10</a></p><small>Cinco filtros, registro de casos, seguimiento a 30 días</small></div><div class="role"><span class="ri" aria-hidden="true">📚</span><h3>Maestra o maestro</h3><p>Empiece por <a href="#cap7">cap. 7</a> y <a href="#cap8">cap. 8</a></p><small>Preguntas restaurativas, guion de círculo, normas del curso</small></div><div class="role"><span class="ri" aria-hidden="true">🏠</span><h3>Madre, padre o tutor</h3><p>Empiece por <a href="#cap11">cap. 11</a></p><small>Ficha para conversar en casa, reunión entre familias</small></div><div class="role"><span class="ri" aria-hidden="true">🎒</span><h3>Estudiante de 5.º o 6.º</h3><p>Empiece por <a href="#cap12">cap. 12</a></p><small>Las cinco preguntas, delegado de convivencia</small></div><div class="role"><span class="ri" aria-hidden="true">🎓</span><h3>Formación docente</h3><p>Empiece por <a href="#parte-II">Partes II</a> y <a href="#parte-III">III</a></p><small>Partes II y III completas, guiones y anexos</small></div></div>
+ <h2 class="sectitle" id="capitulos">Los 13 capítulos</h2>
+ <p class="seclead">Cuatro partes que siguen el recorrido de un caso: el celular de Mayra.</p>
+ <nav class="toc" aria-label="Índice de capítulos"><div class="tocpart" style="--p:#2E7D32"><h3><span>Parte I</span>Comprender el problema</h3><a href="#cap0" style="--c:#2E7D32"><b>0</b><span>Cómo usar este libro</span></a><a href="#cap1" style="--c:#C62828"><b>1</b><span>La violencia que vivimos en la escuela paceña</span></a><a href="#cap2" style="--c:#EF6C00"><b>2</b><span>Castigar, ignorar o reparar</span></a><a href="#cap3" style="--c:#6A1B9A"><b>3</b><span>Lo que la escuela repara y lo que deriva</span></a></div><div class="tocpart" style="--p:#1565C0"><h3><span>Parte II</span>Fundamentos: palabra, cuerpo y ambiente</h3><a href="#cap4" style="--c:#1565C0"><b>4</b><span>La palabra que repara</span></a><a href="#cap5" style="--c:#00838F"><b>5</b><span>El cuerpo que escucha</span></a><a href="#cap6" style="--c:#558B2F"><b>6</b><span>El ambiente que previene</span></a></div><div class="tocpart" style="--p:#AD1457"><h3><span>Parte III</span>La práctica restaurativa</h3><a href="#cap7" style="--c:#AD1457"><b>7</b><span>Las preguntas restaurativas</span></a><a href="#cap8" style="--c:#F9A825"><b>8</b><span>El círculo de aula</span></a><a href="#cap9" style="--c:#4527A0"><b>9</b><span>La conferencia y el acuerdo de resarcimiento</span></a><a href="#cap10" style="--c:#37474F"><b>10</b><span>El director como garante</span></a></div><div class="tocpart" style="--p:#37474F"><h3><span>Parte IV</span>La comunidad que repara</h3><a href="#cap11" style="--c:#D84315"><b>11</b><span>Familias que reparan</span></a><a href="#cap12" style="--c:#0277BD"><b>12</b><span>Niñas y niños que cuidan el lazo</span></a></div></nav>
+ <p class="empty">No encontramos capítulos con esa palabra. Pruebe con otra.</p>
+ 
+<div class="part" id="parte-I" style="--p:#2E7D32">
+ <div class="part-head"><span class="roman">I</span><div><p>Parte I</p><h2>Comprender el problema</h2><span>Mirar la violencia cotidiana y decidir qué casos repara la escuela.</span></div></div>
+ 
+<section class="chapter" id="cap0" style="--c:#2E7D32" data-search="cómo usar este libro este libro se puede leer de corrido o por partes, según el lugar que cada persona ocupa en la escuela, porque todos tienen algo que hacer cuando alguien es dañado. justicia y prácticas restaurativas en la escuela: estrategias clave">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">0</span>
+  <div><p class="kicker">Parte I · Capítulo 0</p><h3>Cómo usar este libro</h3></div>
+  <button class="share" type="button" data-cap="cap0" aria-label="Copiar el enlace del capítulo 0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>Este libro se puede leer de corrido o por partes, según el lugar que cada persona ocupa en la escuela, porque todos tienen algo que hacer cuando alguien es dañado.</blockquote>
+ <ul class="chips"><li><span class="ci">🧵</span><span><small>Caso que recorre el libro</small>El celular de Mayra</span></li></ul>
+ <div class="player" data-cap="cap0" tabindex="0" aria-label="Animación del capítulo 0. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 0"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/0D0-kcMgCtk?autoplay=1&amp;rel=0" data-title="Justicia y prácticas restaurativas en la escuela: estrategias clave" aria-label="Reproducir: Justicia y prácticas restaurativas en la escuela: estrategias clave"><img loading="lazy" src="https://i.ytimg.com/vi/0D0-kcMgCtk/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Justicia y prácticas restaurativas en la escuela: estrategias clave</h4><p>Una visión general del enfoque en el aula.</p><p class="q"><b>Para pensar</b>¿Qué diferencia ve entre «sancionar» y «reparar»?</p><a class="ext" href="https://www.youtube.com/watch?v=0D0-kcMgCtk" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><span></span><a href="#cap1" class="pn">Capítulo 1 →</a></nav>
+</section>
+<section class="chapter" id="cap1" style="--c:#C62828" data-search="la violencia que vivimos en la escuela paceña la violencia escolar no es solo el golpe que se ve; es también la burla, la exclusión y el silencio de los adultos, y todas esas formas dañan el aprendizaje y el lazo entre las personas. código niña, niño y adolescente: tipos de violencia en el sistema educativo frenemos el acoso escolar">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">1</span>
+  <div><p class="kicker">Parte I · Capítulo 1</p><h3>La violencia que vivimos en la escuela paceña</h3></div>
+  <button class="share" type="button" data-cap="cap1" aria-label="Copiar el enlace del capítulo 1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>La violencia escolar no es solo el golpe que se ve; es también la burla, la exclusión y el silencio de los adultos, y todas esas formas dañan el aprendizaje y el lazo entre las personas.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>Un día cualquiera</span></li><li><span class="ci">🧰</span><span><small>Herramienta 1</small>El mapa del daño en mi curso</span></li></ul>
+ <div class="player" data-cap="cap1" tabindex="0" aria-label="Animación del capítulo 1. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 1"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/I9g_83R6Lbg?autoplay=1&amp;rel=0" data-title="Código Niña, Niño y Adolescente: tipos de violencia en el sistema educativo" aria-label="Reproducir: Código Niña, Niño y Adolescente: tipos de violencia en el sistema educativo"><img loading="lazy" src="https://i.ytimg.com/vi/I9g_83R6Lbg/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Código Niña, Niño y Adolescente: tipos de violencia en el sistema educativo</h4><p>Explica las siete formas de violencia del artículo 151 de la Ley 548.</p><p class="q"><b>Para pensar</b>¿Cuál de las siete formas ve con más frecuencia en su escuela?</p><a class="ext" href="https://www.youtube.com/watch?v=I9g_83R6Lbg" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/CwhRqA6zE84?autoplay=1&amp;rel=0" data-title="Frenemos el acoso escolar" aria-label="Reproducir: Frenemos el acoso escolar"><img loading="lazy" src="https://i.ytimg.com/vi/CwhRqA6zE84/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Frenemos el acoso escolar</h4><p>Campaña institucional de UNICEF sobre el acoso entre pares.</p><p class="q"><b>Para pensar</b>¿Qué hacen los testigos en el video? ¿Qué podrían hacer?</p><a class="ext" href="https://www.youtube.com/watch?v=CwhRqA6zE84" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap0" class="pn">← Capítulo 0</a><a href="#cap2" class="pn">Capítulo 2 →</a></nav>
+</section>
+<section class="chapter" id="cap2" style="--c:#EF6C00" data-search="castigar, ignorar o reparar la justicia restaurativa no pregunta primero «¿qué castigo merece?», sino «¿quién fue dañado, qué necesita y quién debe reparar?». entrevista a howard zehr, padre de la justicia restaurativa supuestos de la justicia retributiva y de la justicia restaurativa ¿qué es la ventana de la disciplina social?">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">2</span>
+  <div><p class="kicker">Parte I · Capítulo 2</p><h3>Castigar, ignorar o reparar</h3></div>
+  <button class="share" type="button" data-cap="cap2" aria-label="Copiar el enlace del capítulo 2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>La justicia restaurativa no pregunta primero «¿qué castigo merece?», sino «¿quién fue dañado, qué necesita y quién debe reparar?».</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>El mismo hecho, tres finales</span></li><li><span class="ci">🧰</span><span><small>Herramienta 2</small>¿Cómo respondimos? Ficha de análisis de un caso</span></li></ul>
+ <div class="player" data-cap="cap2" tabindex="0" aria-label="Animación del capítulo 2. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 2"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/IWPlhLcRYSM?autoplay=1&amp;rel=0" data-title="Entrevista a Howard Zehr, padre de la justicia restaurativa" aria-label="Reproducir: Entrevista a Howard Zehr, padre de la justicia restaurativa"><img loading="lazy" src="https://i.ytimg.com/vi/IWPlhLcRYSM/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Entrevista a Howard Zehr, padre de la justicia restaurativa</h4><p>El autor central del capítulo explica su enfoque.</p><p class="q"><b>Para pensar</b>¿Qué preguntas propone Zehr en lugar de «¿quién lo hizo y qué castigo merece?»?</p><a class="ext" href="https://www.youtube.com/watch?v=IWPlhLcRYSM" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/K2yvRYlY-Y0?autoplay=1&amp;rel=0" data-title="Supuestos de la justicia retributiva y de la justicia restaurativa" aria-label="Reproducir: Supuestos de la justicia retributiva y de la justicia restaurativa"><img loading="lazy" src="https://i.ytimg.com/vi/K2yvRYlY-Y0/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Supuestos de la justicia retributiva y de la justicia restaurativa</h4><p>Compara las dos lógicas de justicia.</p><p class="q"><b>Para pensar</b>Ubique su práctica actual en la tabla del capítulo 2.</p><a class="ext" href="https://www.youtube.com/watch?v=K2yvRYlY-Y0" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/YjHRCb-GcNQ?autoplay=1&amp;rel=0" data-title="¿Qué es la ventana de la disciplina social?" aria-label="Reproducir: ¿Qué es la ventana de la disciplina social?"><img loading="lazy" src="https://i.ytimg.com/vi/YjHRCb-GcNQ/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>¿Qué es la ventana de la disciplina social?</h4><p>Explica el modelo de exigencia y apoyo del esquema 2.1.</p><p class="q"><b>Para pensar</b>¿En qué cuadrante actúa usted cuando está cansado?</p><a class="ext" href="https://www.youtube.com/watch?v=YjHRCb-GcNQ" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap1" class="pn">← Capítulo 1</a><a href="#cap3" class="pn">Capítulo 3 →</a></nav>
+</section>
+<section class="chapter" id="cap3" style="--c:#6A1B9A" data-search="lo que la escuela repara y lo que deriva la escuela repara las faltas de convivencia entre estudiantes cuando hay seguridad, reconocimiento y voluntad; la violencia de adultos contra niños, la violencia sexual, la violencia en el hogar o un delito se derivan a la defensoría en 24 horas, y ante la duda, siempre se deriva. código niña, niño y adolescente: preguntas y respuestas">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">3</span>
+  <div><p class="kicker">Parte I · Capítulo 3</p><h3>Lo que la escuela repara y lo que deriva</h3></div>
+  <button class="share" type="button" data-cap="cap3" aria-label="Copiar el enlace del capítulo 3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>La escuela repara las faltas de convivencia entre estudiantes cuando hay seguridad, reconocimiento y voluntad; la violencia de adultos contra niños, la violencia sexual, la violencia en el hogar o un delito se derivan a la Defensoría en 24 horas, y ante la duda, siempre se deriva.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>Lo que apareció en el círculo</span></li><li><span class="ci">🧰</span><span><small>Herramienta 3</small>Ficha de los cinco filtros</span></li></ul>
+ <div class="player" data-cap="cap3" tabindex="0" aria-label="Animación del capítulo 3. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 3"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/dFNrjH3yn3g?autoplay=1&amp;rel=0" data-title="Código Niña, Niño y Adolescente: preguntas y respuestas" aria-label="Reproducir: Código Niña, Niño y Adolescente: preguntas y respuestas"><img loading="lazy" src="https://i.ytimg.com/vi/dFNrjH3yn3g/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Código Niña, Niño y Adolescente: preguntas y respuestas</h4><p>Repaso de la Ley 548 en formato de preguntas.</p><p class="q"><b>Para pensar</b>¿Qué casos de su escuela deberían ir a la Defensoría en 24 horas?</p><a class="ext" href="https://www.youtube.com/watch?v=dFNrjH3yn3g" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap2" class="pn">← Capítulo 2</a><a href="#cap4" class="pn">Capítulo 4 →</a></nav>
+</section>
+</div>
+<div class="part" id="parte-II" style="--p:#1565C0">
+ <div class="part-head"><span class="roman">II</span><div><p>Parte II</p><h2>Fundamentos: palabra, cuerpo y ambiente</h2><span>Por qué la palabra repara, qué necesita el cuerpo para escuchar y cómo previene el ambiente.</span></div></div>
+ 
+<section class="chapter" id="cap4" style="--c:#1565C0" data-search="la palabra que repara responsabilizarse no es repetir una disculpa ni sufrir un castigo, sino decir en nombre propio «yo lo hice», reconocer lo que eso causó y comprometerse a reparar; y eso solo ocurre si alguien escucha. las interacciones «servir y devolver» dan forma a la estructura cerebral">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">4</span>
+  <div><p class="kicker">Parte II · Capítulo 4</p><h3>La palabra que repara</h3></div>
+  <button class="share" type="button" data-cap="cap4" aria-label="Copiar el enlace del capítulo 4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>Responsabilizarse no es repetir una disculpa ni sufrir un castigo, sino decir en nombre propio «yo lo hice», reconocer lo que eso causó y comprometerse a reparar; y eso solo ocurre si alguien escucha.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>El perdón que no dice nada</span></li><li><span class="ci">🧰</span><span><small>Herramienta 4</small>Guía para escuchar a quien causó el daño</span></li></ul>
+ <div class="player" data-cap="cap4" tabindex="0" aria-label="Animación del capítulo 4. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 4"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/NQqnRi0y5OA?autoplay=1&amp;rel=0" data-title="Las interacciones «servir y devolver» dan forma a la estructura cerebral" aria-label="Reproducir: Las interacciones «servir y devolver» dan forma a la estructura cerebral"><img loading="lazy" src="https://i.ytimg.com/vi/NQqnRi0y5OA/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span><span class="badge">Fuente institucional</span></div><h4>Las interacciones «servir y devolver» dan forma a la estructura cerebral</h4><p>Center on the Developing Child, Universidad de Harvard. Muestra el valor de la conversación de ida y vuelta entre adulto y niño.</p><p class="q"><b>Para pensar</b>¿Cómo se parece «servir y devolver» a hacer preguntas abiertas en lugar de exigir una disculpa?</p><a class="ext" href="https://www.youtube.com/watch?v=NQqnRi0y5OA" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap3" class="pn">← Capítulo 3</a><a href="#cap5" class="pn">Capítulo 5 →</a></nav>
+</section>
+<section class="chapter" id="cap5" style="--c:#00838F" data-search="el cuerpo que escucha las neurociencias no explican por qué un niño hace daño ni lo excusan, pero sí enseñan en qué condiciones su cuerpo puede escuchar, hablar y recordar; por eso, primero se calma y después se conversa. en breve: la función ejecutiva, habilidades para la vida y el aprendizaje el estrés tóxico perjudica el desarrollo saludable guía de actividades para fortalecer la función ejecutiva (pdf)">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">5</span>
+  <div><p class="kicker">Parte II · Capítulo 5</p><h3>El cuerpo que escucha</h3></div>
+  <button class="share" type="button" data-cap="cap5" aria-label="Copiar el enlace del capítulo 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>Las neurociencias no explican por qué un niño hace daño ni lo excusan, pero sí enseñan en qué condiciones su cuerpo puede escuchar, hablar y recordar; por eso, primero se calma y después se conversa.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>El círculo que llegó demasiado pronto</span></li><li><span class="ci">🧰</span><span><small>Herramienta 5</small>Protocolo «primero calmar, después hablar»</span></li></ul>
+ <div class="player" data-cap="cap5" tabindex="0" aria-label="Animación del capítulo 5. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 5"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/FxXjxpPrXgI?autoplay=1&amp;rel=0" data-title="En breve: la función ejecutiva, habilidades para la vida y el aprendizaje" aria-label="Reproducir: En breve: la función ejecutiva, habilidades para la vida y el aprendizaje"><img loading="lazy" src="https://i.ytimg.com/vi/FxXjxpPrXgI/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span><span class="badge">Fuente institucional</span></div><h4>En breve: la función ejecutiva, habilidades para la vida y el aprendizaje</h4><p>Center on the Developing Child, Universidad de Harvard. Unos 5 minutos.</p><p class="q"><b>Para pensar</b>¿Qué condiciones del aula ayudan o dañan el autocontrol de los niños?</p><a class="ext" href="https://www.youtube.com/watch?v=FxXjxpPrXgI" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/k_8m7AVgGKo?autoplay=1&amp;rel=0" data-title="El estrés tóxico perjudica el desarrollo saludable" aria-label="Reproducir: El estrés tóxico perjudica el desarrollo saludable"><img loading="lazy" src="https://i.ytimg.com/vi/k_8m7AVgGKo/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span><span class="badge">Fuente institucional</span></div><h4>El estrés tóxico perjudica el desarrollo saludable</h4><p>Center on the Developing Child, Universidad de Harvard.</p><p class="q"><b>Para pensar</b>¿Por qué no conviene conversar con un niño mientras está «en rojo»?</p><a class="ext" href="https://www.youtube.com/watch?v=k_8m7AVgGKo" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><a class="docph" href="https://developingchild.harvard.edu/wp-content/uploads/2024/12/HCDC_EF-guide_Spanish_2020.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 4h17l9 9v31H12z" fill="#fff" opacity=".95"/><path d="M29 4v9h9" fill="none" stroke="currentColor" stroke-width="2"/><rect x="17" y="20" width="16" height="2.5" rx="1" fill="currentColor"/><rect x="17" y="27" width="16" height="2.5" rx="1" fill="currentColor"/><rect x="17" y="34" width="10" height="2.5" rx="1" fill="currentColor"/></svg><span>Documento</span></a></div><div class="body"><div class="meta"><span class="kind">Recurso</span><span class="badge">Fuente institucional</span></div><h4>Guía de actividades para fortalecer la función ejecutiva (PDF)</h4><p>Center on the Developing Child, Universidad de Harvard. Actividades por edad.</p><p class="q"><b>Para pensar</b>Elija una actividad para su curso esta semana.</p><a class="ext" href="https://developingchild.harvard.edu/wp-content/uploads/2024/12/HCDC_EF-guide_Spanish_2020.pdf" target="_blank" rel="noopener">Abrir el recurso <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap4" class="pn">← Capítulo 4</a><a href="#cap6" class="pn">Capítulo 6 →</a></nav>
+</section>
+<section class="chapter" id="cap6" style="--c:#558B2F" data-search="el ambiente que previene la mejor manera de reducir el daño es preparar un ambiente con orden, libertad, responsabilidades reales y adultos que observan antes de intervenir; la justicia restaurativa responde al daño, el ambiente preparado lo previene. el maestro es el niño (tráiler) el método montessori explicado en 4 minutos">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">6</span>
+  <div><p class="kicker">Parte II · Capítulo 6</p><h3>El ambiente que previene</h3></div>
+  <button class="share" type="button" data-cap="cap6" aria-label="Copiar el enlace del capítulo 6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>La mejor manera de reducir el daño es preparar un ambiente con orden, libertad, responsabilidades reales y adultos que observan antes de intervenir; la justicia restaurativa responde al daño, el ambiente preparado lo previene.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>El aula de la profesora Teresa</span></li><li><span class="ci">🧰</span><span><small>Herramienta 6</small>Construir las normas del curso en una sesión</span></li></ul>
+ <div class="player" data-cap="cap6" tabindex="0" aria-label="Animación del capítulo 6. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 6"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/LyqJ6AXruD8?autoplay=1&amp;rel=0" data-title="El maestro es el niño (tráiler)" aria-label="Reproducir: El maestro es el niño (tráiler)"><img loading="lazy" src="https://i.ytimg.com/vi/LyqJ6AXruD8/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>El maestro es el niño (tráiler)</h4><p>Documental sobre la pedagogía Montessori.</p><p class="q"><b>Para pensar</b>¿Qué hace la maestra cuando un niño se equivoca?</p><a class="ext" href="https://www.youtube.com/watch?v=LyqJ6AXruD8" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/FsmB3by0ZJU?autoplay=1&amp;rel=0" data-title="El método Montessori explicado en 4 minutos" aria-label="Reproducir: El método Montessori explicado en 4 minutos"><img loading="lazy" src="https://i.ytimg.com/vi/FsmB3by0ZJU/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>El método Montessori explicado en 4 minutos</h4><p>Resumen breve de los principios del método.</p><p class="q"><b>Para pensar</b>¿Cuál de los cinco principios del capítulo puede aplicar sin recursos extra?</p><a class="ext" href="https://www.youtube.com/watch?v=FsmB3by0ZJU" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap5" class="pn">← Capítulo 5</a><a href="#cap7" class="pn">Capítulo 7 →</a></nav>
+</section>
+</div>
+<div class="part" id="parte-III" style="--p:#AD1457">
+ <div class="part-head"><span class="roman">III</span><div><p>Parte III</p><h2>La práctica restaurativa</h2><span>Preguntas, círculos, conferencias y el sistema que sostiene el director.</span></div></div>
+ 
+<section class="chapter" id="cap7" style="--c:#AD1457" data-search="las preguntas restaurativas la mayoría de los conflictos cotidianos se atienden con una conversación breve guiada por unas pocas preguntas abiertas; no hace falta un círculo para cada empujón. prácticas restaurativas en entornos educativos gestión de conflictos en aulas: reuniones restaurativas">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">7</span>
+  <div><p class="kicker">Parte III · Capítulo 7</p><h3>Las preguntas restaurativas</h3></div>
+  <button class="share" type="button" data-cap="cap7" aria-label="Copiar el enlace del capítulo 7"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>La mayoría de los conflictos cotidianos se atienden con una conversación breve guiada por unas pocas preguntas abiertas; no hace falta un círculo para cada empujón.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>Cinco minutos en el pasillo</span></li><li><span class="ci">🧰</span><span><small>Herramienta 7</small>Tarjeta de bolsillo</span></li></ul>
+ <div class="player" data-cap="cap7" tabindex="0" aria-label="Animación del capítulo 7. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 7"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/PRMZDwOyz68?autoplay=1&amp;rel=0" data-title="Prácticas restaurativas en entornos educativos" aria-label="Reproducir: Prácticas restaurativas en entornos educativos"><img loading="lazy" src="https://i.ytimg.com/vi/PRMZDwOyz68/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Prácticas restaurativas en entornos educativos</h4><p>Presenta el continuo de prácticas, de lo informal a lo formal.</p><p class="q"><b>Para pensar</b>Practique en voz alta las cinco preguntas de la tarjeta del Anexo 2.</p><a class="ext" href="https://www.youtube.com/watch?v=PRMZDwOyz68" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/skF2UiLhj6k?autoplay=1&amp;rel=0" data-title="Gestión de conflictos en aulas: reuniones restaurativas" aria-label="Reproducir: Gestión de conflictos en aulas: reuniones restaurativas"><img loading="lazy" src="https://i.ytimg.com/vi/skF2UiLhj6k/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Gestión de conflictos en aulas: reuniones restaurativas</h4><p>Muestra el uso de las preguntas en una reunión breve.</p><p class="q"><b>Para pensar</b>¿Escucha alguna pregunta que empiece con «¿por qué?»?</p><a class="ext" href="https://www.youtube.com/watch?v=skF2UiLhj6k" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap6" class="pn">← Capítulo 6</a><a href="#cap8" class="pn">Capítulo 8 →</a></nav>
+</section>
+<section class="chapter" id="cap8" style="--c:#F9A825" data-search="el círculo de aula el círculo es una conversación ordenada en la que todos tienen el mismo lugar para hablar y escuchar; sirve para prevenir, cuando se hace cada semana, y para responder, cuando un daño afectó a todo el curso. círculos restaurativos en centros educativos círculos restaurativos para crear comunidad y prevenir tensiones">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">8</span>
+  <div><p class="kicker">Parte III · Capítulo 8</p><h3>El círculo de aula</h3></div>
+  <button class="share" type="button" data-cap="cap8" aria-label="Copiar el enlace del capítulo 8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>El círculo es una conversación ordenada en la que todos tienen el mismo lugar para hablar y escuchar; sirve para prevenir, cuando se hace cada semana, y para responder, cuando un daño afectó a todo el curso.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>El círculo después de la foto</span></li><li><span class="ci">🧰</span><span><small>Herramienta 8</small>Guion de círculo de aula</span></li></ul>
+ <div class="player" data-cap="cap8" tabindex="0" aria-label="Animación del capítulo 8. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 8"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/JRg0XRfNaBc?autoplay=1&amp;rel=0" data-title="Círculos restaurativos en centros educativos" aria-label="Reproducir: Círculos restaurativos en centros educativos"><img loading="lazy" src="https://i.ytimg.com/vi/JRg0XRfNaBc/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Círculos restaurativos en centros educativos</h4><p>Cómo se organiza un círculo con un curso.</p><p class="q"><b>Para pensar</b>Compare lo que ve con el guion del Anexo 3.</p><a class="ext" href="https://www.youtube.com/watch?v=JRg0XRfNaBc" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/F_NU8bfCwHc?autoplay=1&amp;rel=0" data-title="Círculos restaurativos para crear comunidad y prevenir tensiones" aria-label="Reproducir: Círculos restaurativos para crear comunidad y prevenir tensiones"><img loading="lazy" src="https://i.ytimg.com/vi/F_NU8bfCwHc/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Círculos restaurativos para crear comunidad y prevenir tensiones</h4><p>El círculo como práctica preventiva semanal.</p><p class="q"><b>Para pensar</b>¿Qué pregunta usaría en su primer círculo?</p><a class="ext" href="https://www.youtube.com/watch?v=F_NU8bfCwHc" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap7" class="pn">← Capítulo 7</a><a href="#cap9" class="pn">Capítulo 9 →</a></nav>
+</section>
+<section class="chapter" id="cap9" style="--c:#4527A0" data-search="la conferencia y el acuerdo de resarcimiento la conferencia restaurativa es un encuentro preparado entre quienes causaron y sufrieron un daño, con sus familias, que termina en un acuerdo de resarcimiento concreto, proporcional, posible para un niño y verificable. reunión restaurativa en un caso de acoso escolar">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">9</span>
+  <div><p class="kicker">Parte III · Capítulo 9</p><h3>La conferencia y el acuerdo de resarcimiento</h3></div>
+  <button class="share" type="button" data-cap="cap9" aria-label="Copiar el enlace del capítulo 9"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>La conferencia restaurativa es un encuentro preparado entre quienes causaron y sufrieron un daño, con sus familias, que termina en un acuerdo de resarcimiento concreto, proporcional, posible para un niño y verificable.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>El caso de Mayra, resuelto</span></li><li><span class="ci">🧰</span><span><small>Herramienta 9</small>Guion de conferencia y formato de acuerdo</span></li></ul>
+ <div class="player" data-cap="cap9" tabindex="0" aria-label="Animación del capítulo 9. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 9"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/o3c1DUvDTA4?autoplay=1&amp;rel=0" data-title="Reunión restaurativa en un caso de acoso escolar" aria-label="Reproducir: Reunión restaurativa en un caso de acoso escolar"><img loading="lazy" src="https://i.ytimg.com/vi/o3c1DUvDTA4/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Reunión restaurativa en un caso de acoso escolar</h4><p>Simulación de una conferencia completa.</p><p class="q"><b>Para pensar</b>Identifique los cinco momentos del encuentro descritos en el capítulo.</p><a class="ext" href="https://www.youtube.com/watch?v=o3c1DUvDTA4" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap8" class="pn">← Capítulo 8</a><a href="#cap10" class="pn">Capítulo 10 →</a></nav>
+</section>
+<section class="chapter" id="cap10" style="--c:#37474F" data-search="el director como garante la justicia restaurativa no funciona como iniciativa de un docente entusiasta, sino como sistema de toda la escuela; el director lo garantiza con un plan de convivencia, un equipo, una ruta, un registro y un seguimiento. conferencia: la justicia restaurativa escolar programa ciaj y convivencia educativa: justicia restaurativa para la construcción de comunidad">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">10</span>
+  <div><p class="kicker">Parte III · Capítulo 10</p><h3>El director como garante</h3></div>
+  <button class="share" type="button" data-cap="cap10" aria-label="Copiar el enlace del capítulo 10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>La justicia restaurativa no funciona como iniciativa de un docente entusiasta, sino como sistema de toda la escuela; el director lo garantiza con un Plan de Convivencia, un equipo, una ruta, un registro y un seguimiento.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>La oficina llena de actas</span></li><li><span class="ci">🧰</span><span><small>Herramienta 10</small>Registro de casos y seguimiento a 30 días</span></li></ul>
+ <div class="player" data-cap="cap10" tabindex="0" aria-label="Animación del capítulo 10. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 10"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/bZAvkwgR5pk?autoplay=1&amp;rel=0" data-title="Conferencia: la justicia restaurativa escolar" aria-label="Reproducir: Conferencia: la justicia restaurativa escolar"><img loading="lazy" src="https://i.ytimg.com/vi/bZAvkwgR5pk/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Conferencia: la justicia restaurativa escolar</h4><p>Cómo una escuela entera adopta el enfoque.</p><p class="q"><b>Para pensar</b>¿Qué necesita su escuela para que lo restaurativo no dependa de unos pocos?</p><a class="ext" href="https://www.youtube.com/watch?v=bZAvkwgR5pk" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/gLB-zSF8pjk?autoplay=1&amp;rel=0" data-title="Programa CIAJ y convivencia educativa: justicia restaurativa para la construcción de comunidad" aria-label="Reproducir: Programa CIAJ y convivencia educativa: justicia restaurativa para la construcción de comunidad"><img loading="lazy" src="https://i.ytimg.com/vi/gLB-zSF8pjk/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Programa CIAJ y convivencia educativa: justicia restaurativa para la construcción de comunidad</h4><p>Experiencia institucional de convivencia con enfoque restaurativo.</p><p class="q"><b>Para pensar</b>¿Qué parte del Plan de Convivencia de su escuela habría que cambiar?</p><a class="ext" href="https://www.youtube.com/watch?v=gLB-zSF8pjk" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap9" class="pn">← Capítulo 9</a><a href="#cap11" class="pn">Capítulo 11 →</a></nav>
+</section>
+</div>
+<div class="part" id="parte-IV" style="--p:#37474F">
+ <div class="part-head"><span class="roman">IV</span><div><p>Parte IV</p><h2>La comunidad que repara</h2><span>Las familias y los propios estudiantes, protagonistas del cuidado.</span></div></div>
+ 
+<section class="chapter" id="cap11" style="--c:#D84315" data-search="familias que reparan la familia repara cuando acompaña a su hijo a hacerse cargo de lo que hizo, o a decir lo que necesita, sin defenderlo a toda costa, sin castigarlo sin hablar y sin convertir el conflicto de los niños en una guerra entre adultos. unicef promueve pautas de crianza positiva ¿cómo poner límites sin violencia? (lista de videos)">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">11</span>
+  <div><p class="kicker">Parte IV · Capítulo 11</p><h3>Familias que reparan</h3></div>
+  <button class="share" type="button" data-cap="cap11" aria-label="Copiar el enlace del capítulo 11"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>La familia repara cuando acompaña a su hijo a hacerse cargo de lo que hizo, o a decir lo que necesita, sin defenderlo a toda costa, sin castigarlo sin hablar y sin convertir el conflicto de los niños en una guerra entre adultos.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>Dos familias en la puerta</span></li><li><span class="ci">🧰</span><span><small>Herramienta 11</small>Ficha para conversar en casa</span></li></ul>
+ <div class="player" data-cap="cap11" tabindex="0" aria-label="Animación del capítulo 11. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 11"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/f0oQWYqR_6k?autoplay=1&amp;rel=0" data-title="UNICEF promueve pautas de crianza positiva" aria-label="Reproducir: UNICEF promueve pautas de crianza positiva"><img loading="lazy" src="https://i.ytimg.com/vi/f0oQWYqR_6k/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>UNICEF promueve pautas de crianza positiva</h4><p>Crianza sin violencia en la niñez y la adolescencia.</p><p class="q"><b>Para pensar</b>¿Qué puede hacer en casa la semana después de un conflicto escolar?</p><a class="ext" href="https://www.youtube.com/watch?v=f0oQWYqR_6k" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/videoseries?list=PLj3yk0IHYaJmiuW6iDSXl0_2lJi_JMjrG&amp;autoplay=1" data-title="¿Cómo poner límites sin violencia? (lista de videos)" aria-label="Reproducir: ¿Cómo poner límites sin violencia? (lista de videos)"><span class="ph list" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="6" y="10" width="28" height="4" rx="2"/><rect x="6" y="20" width="28" height="4" rx="2"/><rect x="6" y="30" width="18" height="4" rx="2"/><path d="M30 28l12 7-12 7z"/></svg>Lista de videos</span><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>¿Cómo poner límites sin violencia? (lista de videos)</h4><p>Serie de videos breves para madres, padres y tutores.</p><p class="q"><b>Para pensar</b>Elija un video para compartir en la próxima reunión de padres.</p><a class="ext" href="https://www.youtube.com/playlist?list=PLj3yk0IHYaJmiuW6iDSXl0_2lJi_JMjrG" target="_blank" rel="noopener">Ver la lista en YouTube <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap10" class="pn">← Capítulo 10</a><a href="#cap12" class="pn">Capítulo 12 →</a></nav>
+</section>
+<section class="chapter" id="cap12" style="--c:#0277BD" data-search="niñas y niños que cuidan el lazo los estudiantes no son solo destinatarios de la justicia restaurativa; pueden ser protagonistas de la prevención, siempre que los adultos les den un rol real y no les carguen la responsabilidad de resolver los casos. la mediación escolar para alumnos de primaria ciberbullying: el acoso que no descansa ciberacoso: qué es y cómo detenerlo">
+ <header class="ch-head">
+  <span class="ch-num" aria-hidden="true">12</span>
+  <div><p class="kicker">Parte IV · Capítulo 12</p><h3>Niñas y niños que cuidan el lazo</h3></div>
+  <button class="share" type="button" data-cap="cap12" aria-label="Copiar el enlace del capítulo 12"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button>
+ </header>
+ <blockquote class="idea"><span>La idea en una frase</span>Los estudiantes no son solo destinatarios de la justicia restaurativa; pueden ser protagonistas de la prevención, siempre que los adultos les den un rol real y no les carguen la responsabilidad de resolver los casos.</blockquote>
+ <ul class="chips"><li><span class="ci">🎬</span><span><small>Escena paceña</small>La asamblea de 6.º A</span></li><li><span class="ci">🧰</span><span><small>Herramienta 12</small>Compromiso del delegado de convivencia</span></li></ul>
+ <div class="player" data-cap="cap12" tabindex="0" aria-label="Animación del capítulo 12. Use las flechas para cambiar de escena y la barra espaciadora para reproducir.">
+  <div class="ptop"><span class="tag">Animación del libro</span><strong class="atitle"></strong><span class="count" aria-live="off"></span></div>
+  <div class="stage"><svg viewBox="0 0 800 450" role="img" aria-label="Esquema animado del capítulo 12"></svg></div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p class="cap" aria-live="polite"></p>
+  <div class="ctrl">
+   <button class="prev" type="button" aria-label="Escena anterior">◀</button>
+   <button class="play" type="button"><span aria-hidden="true">▶</span> Reproducir</button>
+   <button class="next" type="button" aria-label="Escena siguiente">▶</button>
+   <button class="voz" type="button" aria-pressed="false"><span aria-hidden="true">🔈</span> Narración</button>
+   <button class="full" type="button" aria-label="Pantalla completa">⛶</button>
+   <div class="dots"></div>
+  </div>
+ </div>
+ <h4 class="more">Para ampliar</h4>
+ <div class="grid"><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/-l1XJoy0n-0?autoplay=1&amp;rel=0" data-title="La mediación escolar para alumnos de primaria" aria-label="Reproducir: La mediación escolar para alumnos de primaria"><img loading="lazy" src="https://i.ytimg.com/vi/-l1XJoy0n-0/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>La mediación escolar para alumnos de primaria</h4><p>Explicada para niñas y niños.</p><p class="q"><b>Para pensar</b>¿Qué puede hacer un delegado y qué debe dejar a un adulto?</p><a class="ext" href="https://www.youtube.com/watch?v=-l1XJoy0n-0" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/PVr7A9wjU20?autoplay=1&amp;rel=0" data-title="Ciberbullying: el acoso que no descansa" aria-label="Reproducir: Ciberbullying: el acoso que no descansa"><img loading="lazy" src="https://i.ytimg.com/vi/PVr7A9wjU20/hqdefault.jpg" alt="" onerror="this.remove()"><span class="playico" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35.1 67.9 24 67.9 24s0-11.1-1.4-16.3z"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div><div class="body"><div class="meta"><span class="kind">Video</span></div><h4>Ciberbullying: el acoso que no descansa</h4><p>Sobre el acoso en redes y grupos de mensajería, como el caso de Mayra.</p><p class="q"><b>Para pensar</b>¿Qué haría si una foto de un compañero circula en el grupo del curso?</p><a class="ext" href="https://www.youtube.com/watch?v=PVr7A9wjU20" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="media"><a class="docph" href="https://www.unicef.org/es/end-violence/ciberacoso-que-es-y-como-detenerlo" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 4h17l9 9v31H12z" fill="#fff" opacity=".95"/><path d="M29 4v9h9" fill="none" stroke="currentColor" stroke-width="2"/><rect x="17" y="20" width="16" height="2.5" rx="1" fill="currentColor"/><rect x="17" y="27" width="16" height="2.5" rx="1" fill="currentColor"/><rect x="17" y="34" width="10" height="2.5" rx="1" fill="currentColor"/></svg><span>Documento</span></a></div><div class="body"><div class="meta"><span class="kind">Recurso</span><span class="badge">Fuente institucional</span></div><h4>Ciberacoso: qué es y cómo detenerlo</h4><p>Guía de UNICEF con preguntas y respuestas para estudiantes y familias.</p><p class="q"><b>Para pensar</b>Lea la guía con su curso y anoten tres acuerdos para el grupo de WhatsApp.</p><a class="ext" href="https://www.unicef.org/es/end-violence/ciberacoso-que-es-y-como-detenerlo" target="_blank" rel="noopener">Abrir el recurso <span aria-hidden="true">↗</span></a></div></article></div>
+ <nav class="pager" aria-label="Navegación entre capítulos"><a href="#cap11" class="pn">← Capítulo 11</a><a href="#inicio" class="pn">Volver al inicio ↑</a></nav>
+</section>
+</div>
+</main>
+<footer>
+ <div class="in">
+  <div>
+   <h2>Reparar con palabras</h2>
+   <p>Justicia restaurativa para la escuela primaria en La Paz · Lola Colque Jiménez · La Paz, 2026.</p>
+   <p>Las animaciones son producción propia del libro. Los videos y documentos externos pertenecen a sus autores y se muestran desde sus plataformas oficiales; este índice solo los enlaza con fines educativos y no los copia. Si un video deja de estar disponible, el enlace lleva a la página original para comprobarlo.</p>
+   <p><b>Alto: esto se deriva.</b> La violencia sexual, el maltrato de un adulto a un niño, la violencia en el hogar y los delitos se denuncian a la Defensoría de la Niñez y Adolescencia en un plazo máximo de 24 horas (Ley N.º 548, art. 155).</p>
+  </div>
+  <div>
+   <p class="cite"><b>Cómo citar</b><br>Colque Jiménez, L. (2026). <i>Reparar con palabras: Justicia restaurativa para la escuela primaria en La Paz</i>. Índice digital.</p>
+   <p>Última revisión: diciembre de 2026.</p>
+   <p><a href="#inicio">Volver al inicio ↑</a></p>
+  </div>
+ </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>/* Motor de animaciones narradas · Reparar con palabras · v2 */
+(function(){
+const NS="http://www.w3.org/2000/svg";
+const REDUCED=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+function wrap(str,max){const w=String(str).split(" ");const lines=[];let cur="";for(const x of w){if((cur+" "+x).trim().length>max&&cur){lines.push(cur);cur=x;}else cur=(cur+" "+x).trim();}if(cur)lines.push(cur);return lines;}
+function lum(hex){const m=/^#?([0-9a-f]{6})$/i.exec(hex||"");if(!m)return 1;const n=parseInt(m[1],16);return(0.299*(n>>16)+0.587*((n>>8)&255)+0.114*(n&255))/255;}
+const SKIN=["#C98E62","#B57A50","#D9A57B","#A86B44","#E0B48C"];
+const HAIR=["#2B1B12","#1E140E","#3A2618","#24170F"];
+function H(svg,color,uid){
+  const g=el("g",{},svg);
+  function anim(node,d){if(d===undefined||d<0||REDUCED)return node;node.classList.add("pop");node.style.animationDelay=d+"s";return node;}
+  function mtext(parent,x,y,str,o){const size=o.size||20,lines=wrap(str,o.max||Math.max(6,Math.floor((o.w||400)/(size*0.55))));const t=el("text",{x:x,y:y-(lines.length-1)*size*0.6,"text-anchor":o.anchor||"middle","dominant-baseline":"middle","font-size":size,"font-weight":o.weight||600,fill:o.fill||"#1d2433"},parent);lines.forEach((l,i)=>{el("tspan",{x:x,dy:i?size*1.2:0},t).textContent=l;});return t;}
+  const SH="url(#sh-"+uid+")";
+  return {
+    color:color,
+    title(s){const t=el("text",{x:400,y:40,"text-anchor":"middle","font-size":27,"font-weight":700,fill:color,class:"svg-title"},g);t.textContent=s;el("rect",{x:370,y:54,width:60,height:4,rx:2,fill:"#E0A526"},g);return t;},
+    box(x,y,w,h,o={}){const gg=anim(el("g",{},g),o.d);const f=o.fill||"#fff";el("rect",{x,y,width:w,height:h,rx:o.r??16,fill:f,stroke:o.stroke||color,"stroke-width":o.sw||2.5,filter:SH},gg);if(f!=="#fff"&&lum(f)<0.6)el("rect",{x:x+3,y:y+3,width:w-6,height:Math.min(h/2,40),rx:(o.r??16)-3,fill:"#fff",opacity:0.10},gg);if(o.text)mtext(gg,x+w/2,y+h/2,o.text,{size:o.size||19,w:w-20,fill:o.tc||(lum(f)<0.55?"#fff":"#1d2433"),weight:o.weight});return gg;},
+    txt(x,y,s,o={}){const gg=anim(el("g",{},g),o.d);mtext(gg,x,y,s,{size:o.size||20,w:o.w||700,fill:o.fill,anchor:o.anchor,weight:o.weight});return gg;},
+    arrow(x1,y1,x2,y2,o={}){const gg=anim(el("g",{},g),o.d);const c=o.color||"#5b6475";el("line",{x1,y1,x2,y2,stroke:c,"stroke-width":o.sw||4,"stroke-linecap":"round","stroke-dasharray":o.dash||"none"},gg);const a=Math.atan2(y2-y1,x2-x1),L=15;el("path",{d:`M${x2},${y2} L${x2-L*Math.cos(a-0.42)},${y2-L*Math.sin(a-0.42)} Q${x2-L*0.7*Math.cos(a)},${y2-L*0.7*Math.sin(a)} ${x2-L*Math.cos(a+0.42)},${y2-L*Math.sin(a+0.42)} Z`,fill:c,"stroke-linejoin":"round"},gg);if(o.label){const lx=(x1+x2)/2+(o.lx||0),ly=(y1+y2)/2+(o.ly||-12);const t=el("text",{x:lx,y:ly,"text-anchor":"middle","font-size":16,"font-weight":700,fill:c,"paint-order":"stroke",stroke:"#fffaf2","stroke-width":5},gg);t.textContent=o.label;}return gg;},
+    circ(cx,cy,r,o={}){const gg=anim(el("g",{},g),o.d);el("circle",{cx,cy,r,fill:o.fill||color,stroke:o.stroke||"none","stroke-width":o.sw||3,opacity:o.op??1,filter:(o.op??1)<1?"none":SH},gg);if(o.text)mtext(gg,cx,cy,o.text,{size:o.size||18,w:r*1.8,fill:o.tc||"#fff"});return gg;},
+    kid(x,y,o={}){const gg=anim(el("g",{},g),o.d);const c=o.color||color,s=o.s||1,k=Math.abs(Math.round(x*7+y*3)),skin=SKIN[k%SKIN.length],hair=HAIR[k%HAIR.length],girl=(k%2)===0;
+      el("ellipse",{cx:x,cy:y+30*s,rx:26*s,ry:5*s,fill:"#000",opacity:0.08},gg);
+      el("path",{d:`M${x-23*s},${y+28*s} Q${x-24*s},${y-12*s} ${x},${y-14*s} Q${x+24*s},${y-12*s} ${x+23*s},${y+28*s} Z`,fill:c},gg);
+      el("path",{d:`M${x-8*s},${y-13*s} L${x},${y-3*s} L${x+8*s},${y-13*s} Z`,fill:"#fff"},gg);
+      el("rect",{x:x-5*s,y:y-21*s,width:10*s,height:8*s,fill:skin},gg);
+      if(girl){el("path",{d:`M${x-18*s},${y-36*s} Q${x-21*s},${y-6*s} ${x-12*s},${y-12*s} L${x+12*s},${y-12*s} Q${x+21*s},${y-6*s} ${x+18*s},${y-36*s} Z`,fill:hair},gg);}
+      el("circle",{cx:x,cy:y-34*s,r:16.5*s,fill:skin},gg);
+      el("path",{d:`M${x-17*s},${y-36*s} Q${x-15*s},${y-55*s} ${x},${y-52*s} Q${x+16*s},${y-55*s} ${x+17*s},${y-36*s} Q${x+8*s},${y-45*s} ${x-4*s},${y-42*s} Q${x-12*s},${y-41*s} ${x-17*s},${y-36*s} Z`,fill:hair},gg);
+      el("circle",{cx:x-6*s,cy:y-34*s,r:2.1*s,fill:"#2b1b12"},gg);el("circle",{cx:x+6*s,cy:y-34*s,r:2.1*s,fill:"#2b1b12"},gg);
+      el("circle",{cx:x-10*s,cy:y-28*s,r:3*s,fill:"#E26D5A",opacity:0.25},gg);el("circle",{cx:x+10*s,cy:y-28*s,r:3*s,fill:"#E26D5A",opacity:0.25},gg);
+      const m=o.mood||"ok";
+      if(m==="sad"){el("path",{d:`M${x-6*s},${y-23*s} Q${x},${y-28*s} ${x+6*s},${y-23*s}`,stroke:"#5a3d2b",fill:"none","stroke-width":2,"stroke-linecap":"round"},gg);el("path",{d:`M${x+7*s},${y-31*s} q1.5,4 0,6 q-1.5,-2 0,-6`,fill:"#6fb3e0"},gg);}
+      else el("path",{d:`M${x-6*s},${y-27*s} Q${x},${y-21*s} ${x+6*s},${y-27*s}`,stroke:"#5a3d2b",fill:"none","stroke-width":2,"stroke-linecap":"round"},gg);
+      if(o.label){const t=el("text",{x,y:y+50*s,"text-anchor":"middle","font-size":15,"font-weight":700,fill:"#1d2433"},gg);t.textContent=o.label;}return gg;},
+    bubble(x,y,w,s,o={}){const gg=anim(el("g",{},g),o.d);const lines=wrap(s,Math.floor(w/10));const h=26+lines.length*22;el("path",{d:`M${x+18},${y} h${w-36} q18,0 18,18 v${h-36} q0,18 -18,18 h${-(w-58)} l-12,18 l-2,-18 h-4 q-18,0 -18,-18 v${-(h-36)} q0,-18 18,-18 z`,fill:o.fill||"#fff",stroke:o.stroke||color,"stroke-width":2.5,filter:SH,"stroke-linejoin":"round"},gg);mtext(gg,x+w/2,y+h/2,s,{size:18,w:w-24,weight:600});return gg;},
+    raw(fn,d){const gg=anim(el("g",{},g),d);fn(gg,el);return gg;}
+  };
+}
+let UID=0;
+function backdrop(svg,color,uid){
+  const defs=el("defs",{},svg);
+  const f=el("filter",{id:"sh-"+uid,x:"-20%",y:"-20%",width:"140%",height:"150%"},defs);
+  el("feDropShadow",{dx:0,dy:3,stdDeviation:4,"flood-color":"#1d2433","flood-opacity":0.16},f);
+  const p=el("pattern",{id:"dots-"+uid,width:22,height:22,patternUnits:"userSpaceOnUse"},defs);
+  el("circle",{cx:2,cy:2,r:1.2,fill:color,opacity:0.10},p);
+  el("rect",{x:0,y:0,width:800,height:450,fill:"#fffaf2"},svg);
+  el("rect",{x:0,y:0,width:800,height:450,fill:"url(#dots-"+uid+")"},svg);
+  el("path",{d:"M0,438 C120,426 220,450 340,440 S560,426 680,440 S780,446 800,436",stroke:"#E0A526","stroke-width":3,fill:"none",opacity:0.55,"stroke-dasharray":"10 7"},svg);
+}
+function play(container,data){
+  const svg=container.querySelector("svg"),cap=container.querySelector(".cap"),dots=container.querySelector(".dots"),bPlay=container.querySelector(".play"),bPrev=container.querySelector(".prev"),bNext=container.querySelector(".next"),bVoz=container.querySelector(".voz"),bFull=container.querySelector(".full"),count=container.querySelector(".count"),bar=container.querySelector(".bar i");
+  const uid=++UID;let i=0,timer=null,playing=false,voz=false;
+  data.scenes.forEach((_,k)=>{const b=document.createElement("button");b.className="dot";b.type="button";b.setAttribute("aria-label","Escena "+(k+1));b.onclick=()=>{show(k);if(playing)schedule();};dots.appendChild(b);});
+  function show(k){i=k;while(svg.firstChild)svg.removeChild(svg.firstChild);backdrop(svg,data.color,uid);const h=H(svg,data.color,uid);data.scenes[k].draw(h);cap.textContent=data.scenes[k].t;[...dots.children].forEach((d,j)=>{d.classList.toggle("on",j===k);d.setAttribute("aria-current",j===k?"step":"false");});if(count)count.textContent=(k+1)+" / "+data.scenes.length;if(bar)bar.style.width=((k+1)/data.scenes.length*100)+"%";if(voz)speak(data.scenes[k].t);}
+  function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="es-419";const vs=speechSynthesis.getVoices();const v=vs.find(v=>/^es-(419|MX|US|BO|AR|CO)/i.test(v.lang))||vs.find(v=>/^es/i.test(v.lang));if(v)u.voice=v;u.rate=0.95;u.onend=()=>{if(playing){clearTimeout(timer);timer=setTimeout(next,700);}};speechSynthesis.speak(u);}catch(e){}}
+  function schedule(){clearTimeout(timer);if(!voz)timer=setTimeout(next,Math.max(5500,data.scenes[i].t.length*72));}
+  function next(){if(i<data.scenes.length-1){show(i+1);schedule();}else{stop();}}
+  function start(){playing=true;container.classList.add("playing");bPlay.innerHTML="<span aria-hidden='true'>❚❚</span> Pausa";if(voz)speak(data.scenes[i].t);schedule();}
+  function stop(){playing=false;container.classList.remove("playing");bPlay.innerHTML="<span aria-hidden='true'>▶</span> Reproducir";clearTimeout(timer);try{speechSynthesis.cancel();}catch(e){}}
+  bPlay.onclick=()=>{if(playing)stop();else{if(i===data.scenes.length-1)show(0);start();}};
+  bPrev.onclick=()=>{show(Math.max(0,i-1));if(playing)schedule();};
+  bNext.onclick=()=>{show(Math.min(data.scenes.length-1,i+1));if(playing)schedule();};
+  bVoz.onclick=()=>{voz=!voz;bVoz.classList.toggle("on",voz);bVoz.setAttribute("aria-pressed",voz);bVoz.innerHTML=voz?"<span aria-hidden='true'>🔊</span> Narración activada":"<span aria-hidden='true'>🔈</span> Narración";if(!voz){try{speechSynthesis.cancel();}catch(e){}}else{speak(data.scenes[i].t);}if(playing)schedule();};
+  if(bFull)bFull.onclick=()=>{const s=container.querySelector(".stage");if(document.fullscreenElement)document.exitFullscreen();else if(s.requestFullscreen)s.requestFullscreen();};
+  container.addEventListener("keydown",e=>{if(e.target.tagName==="BUTTON"&&(e.key===" "||e.key==="Enter"))return;if(e.key==="ArrowRight"){bNext.click();e.preventDefault();}else if(e.key==="ArrowLeft"){bPrev.click();e.preventDefault();}else if(e.key===" "){bPlay.click();e.preventDefault();}});
+  if("IntersectionObserver" in window)new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting&&playing)stop();}),{threshold:0.15}).observe(container);
+  show(0);
+}
+window.ANIM_PLAY=play;
+})();
+</script>
+<script>window.ANIMS={
+cap0:{titulo:"Un libro para reparar",scenes:[
+ {t:"Este libro tiene cuatro partes. La primera ayuda a entender la violencia que vivimos en la escuela y a decidir qué casos repara la escuela y cuáles deriva.",draw:h=>{h.title("Las cuatro partes del libro");const P=[["I","Entender y decidir","#2E7D32"],["II","El sujeto, el cuerpo y el ambiente","#1565C0"],["III","Las prácticas","#AD1457"],["IV","La comunidad","#37474F"]];P.forEach((p,k)=>h.box(40+k*185,120,170,200,{fill:p[2],stroke:p[2],tc:"#fff",text:"Parte "+p[0]+": "+p[1],size:20,d:k===0?0.2:-1}));}},
+ {t:"La segunda parte mira al niño que responde: su palabra, su cuerpo y el ambiente del aula.",draw:h=>{h.title("Las cuatro partes del libro");const P=[["I","Entender y decidir","#2E7D32"],["II","El sujeto, el cuerpo y el ambiente","#1565C0"],["III","Las prácticas","#AD1457"],["IV","La comunidad","#37474F"]];P.forEach((p,k)=>h.box(40+k*185,120,170,200,{fill:k<=1?p[2]:"#eee",stroke:p[2],tc:k<=1?"#fff":"#888",text:"Parte "+p[0]+": "+p[1],size:20,d:k===1?0.2:-1}));}},
+ {t:"La tercera enseña tres prácticas: las preguntas restaurativas, el círculo de aula y la conferencia con acuerdo de resarcimiento. La cuarta reúne al director, las familias y los propios estudiantes.",draw:h=>{h.title("Las cuatro partes del libro");const P=[["I","Entender y decidir","#2E7D32"],["II","El sujeto, el cuerpo y el ambiente","#1565C0"],["III","Las prácticas","#AD1457"],["IV","La comunidad","#37474F"]];P.forEach((p,k)=>h.box(40+k*185,120,170,200,{fill:p[2],stroke:p[2],tc:"#fff",text:"Parte "+p[0]+": "+p[1],size:20,d:k>=2?0.2+(k-2)*0.6:-1}));}},
+ {t:"Un caso recorre todo el libro: a Mayra le rompieron el celular y una foto suya circuló en el grupo de WhatsApp del curso. Capítulo a capítulo veremos cómo se repara ese daño.",draw:h=>{h.title("El hilo del libro: el caso de Mayra");h.kid(200,260,{color:"#1565C0",label:"Mayra",mood:"sad",s:1.6,d:0.1});h.box(330,150,200,80,{text:"Celular roto",d:0.6});h.box(330,260,200,80,{text:"Foto en el grupo",d:1.0});h.arrow(530,245,640,245,{d:1.4,color:"#2E7D32"});h.box(640,195,130,100,{fill:"#2E7D32",tc:"#fff",text:"¿Cómo se repara?",d:1.6});}}]},
+cap1:{titulo:"El iceberg de la violencia escolar",scenes:[
+ {t:"La violencia que los adultos vemos es solo la punta del iceberg: el golpe, la pelea en el patio.",draw:h=>{h.title("El iceberg de la violencia escolar");h.raw((g,el)=>{el("rect",{x:0,y:170,width:800,height:280,fill:"#cfe8f7"},g);el("path",{d:"M330,170 L400,80 L470,170 Z",fill:"#fff",stroke:"#7aa9c9","stroke-width":3},g);},-1);h.txt(400,145,"Golpes y peleas",{size:18,d:0.3});}},
+ {t:"Debajo del agua está lo que casi no vemos: los insultos, las burlas, los apodos, la exclusión y el daño en los grupos de WhatsApp.",draw:h=>{h.title("El iceberg de la violencia escolar");h.raw((g,el)=>{el("rect",{x:0,y:170,width:800,height:280,fill:"#cfe8f7"},g);el("path",{d:"M330,170 L400,80 L470,170 Z",fill:"#fff",stroke:"#7aa9c9","stroke-width":3},g);el("path",{d:"M330,170 L190,420 L610,420 L470,170 Z",fill:"#e9f4fb",stroke:"#7aa9c9","stroke-width":3},g);},-1);h.txt(400,145,"Golpes y peleas",{size:18});["Insultos y apodos","Burlas","Exclusión","Ciberacoso"].forEach((s,k)=>h.txt(400,215+k*50,s,{size:20,fill:"#C62828",d:0.3+k*0.5}));}},
+ {t:"La Ley 548 reconoce siete formas de violencia en el sistema educativo. Mientras no sean delitos, la ley las considera infracciones.",draw:h=>{h.title("Siete formas de violencia (Ley 548, art. 151)");["Entre pares","Entre no pares","Verbal","Discriminación","En razón de género","Por situación económica","Cibernética"].forEach((s,k)=>h.box(50+(k%4)*180,110+Math.floor(k/4)*130,165,100,{text:s,d:0.2+k*0.35}));}},
+ {t:"Todo daño tiene tres lugares: quien lo causa, quien lo recibe y quienes miran. Los testigos son la clave, porque lo que hacen cambia lo que pasa.",draw:h=>{h.title("El triángulo del daño");h.kid(400,170,{label:"Quien causa",color:"#C62828",d:0.2});h.kid(200,360,{label:"Quien recibe",color:"#1565C0",mood:"sad",d:0.6});h.kid(600,360,{label:"Testigos",color:"#F9A825",d:1.0});h.arrow(370,200,230,300,{d:0.4,color:"#C62828"});h.arrow(560,350,250,350,{d:1.4,color:"#2E7D32",label:"¿Se ríen, callan o ayudan?",ly:-16});}}]},
+cap2:{titulo:"Castigar, ignorar o reparar",scenes:[
+ {t:"Ante un daño, la escuela suele preguntar: ¿qué norma se rompió?, ¿quién fue?, ¿qué castigo merece? Es la lógica del castigo.",draw:h=>{h.title("Dos maneras de hacer justicia");h.box(40,90,340,320,{fill:"#f2f2f2",stroke:"#888",text:" ",d:-1});h.txt(210,120,"Justicia del castigo",{size:22,fill:"#555",weight:800});["¿Qué norma se rompió?","¿Quién fue?","¿Qué castigo merece?"].forEach((s,k)=>h.box(70,160+k*75,280,60,{stroke:"#888",text:s,size:18,d:0.3+k*0.5}));}},
+ {t:"La justicia restaurativa cambia las preguntas: ¿quién fue dañado?, ¿qué necesita?, ¿quién debe reparar y cómo?",draw:h=>{h.title("Dos maneras de hacer justicia");h.box(40,90,340,320,{fill:"#f2f2f2",stroke:"#888",text:" "});h.txt(210,120,"Justicia del castigo",{size:22,fill:"#555",weight:800});["¿Qué norma se rompió?","¿Quién fue?","¿Qué castigo merece?"].forEach((s,k)=>h.box(70,160+k*75,280,60,{stroke:"#888",text:s,size:18}));h.box(420,90,340,320,{fill:"#fff3e6",text:" ",d:0.2});h.txt(590,120,"Justicia restaurativa",{size:22,fill:"#EF6C00",weight:800,d:0.2});["¿Quién fue dañado?","¿Qué necesita?","¿Quién repara y cómo?"].forEach((s,k)=>h.box(450,160+k*75,280,60,{text:s,size:18,d:0.6+k*0.5}));}},
+ {t:"La ventana de la disciplina cruza dos cosas: cuánto exige el adulto y cuánto apoya. Exigir sin apoyar es castigar. Apoyar sin exigir es dejar hacer.",draw:h=>{h.title("La ventana de la disciplina");h.arrow(120,410,120,80,{color:"#1d2433"});h.arrow(120,410,760,410,{color:"#1d2433"});h.txt(70,240,"Exigencia",{size:16});h.txt(440,438,"Apoyo",{size:16});h.box(140,90,300,150,{fill:"#fde3e3",stroke:"#C62828",text:"Castigar: se hace A él",d:0.3});h.box(450,250,300,150,{fill:"#fff7d6",stroke:"#F9A825",text:"Dejar hacer: se hace POR él",d:0.9});h.box(140,250,300,150,{fill:"#eee",stroke:"#888",text:"Ignorar: NO se hace nada",d:1.5});}},
+ {t:"Exigir y apoyar a la vez es la vía restaurativa: se hace CON el estudiante. Es más exigente, no más blanda.",draw:h=>{h.title("La ventana de la disciplina");h.arrow(120,410,120,80,{color:"#1d2433"});h.arrow(120,410,760,410,{color:"#1d2433"});h.box(140,90,300,150,{fill:"#fde3e3",stroke:"#C62828",text:"Castigar: A él"});h.box(450,250,300,150,{fill:"#fff7d6",stroke:"#F9A825",text:"Dejar hacer: POR él"});h.box(140,250,300,150,{fill:"#eee",stroke:"#888",text:"Ignorar: NO"});h.box(450,90,300,150,{fill:"#EF6C00",stroke:"#EF6C00",tc:"#fff",text:"Reparar: CON él",size:24,d:0.3});}}]},
+cap3:{titulo:"Los cinco filtros",scenes:[
+ {t:"Antes de decidir qué hacer con un caso, el equipo de convivencia lo pasa por cinco filtros, en orden.",draw:h=>{h.title("Los cinco filtros");["1. Naturaleza del hecho","2. Seguridad","3. Reconocimiento","4. Voluntariedad","5. Reparabilidad"].forEach((s,k)=>h.box(60,75+k*72,300,56,{text:s,size:18,d:0.2+k*0.4}));}},
+ {t:"Si el hecho es violencia sexual, maltrato de un adulto, violencia en el hogar, lesiones, armas, drogas o un posible delito, no pasa el primer filtro. Si la persona dañada no está segura, no pasa el segundo. En ambos casos se deriva a la Defensoría en 24 horas.",draw:h=>{h.title("Los cinco filtros");["1. Naturaleza del hecho","2. Seguridad","3. Reconocimiento","4. Voluntariedad","5. Reparabilidad"].forEach((s,k)=>h.box(60,75+k*72,300,56,{text:s,size:18,fill:k<2?"#f1e6f8":"#fff"}));h.arrow(360,103,520,140,{color:"#6A1B9A",d:0.3});h.arrow(360,175,520,150,{color:"#6A1B9A",d:0.6});h.box(520,105,240,90,{fill:"#6A1B9A",tc:"#fff",text:"Derivar a la Defensoría en 24 horas",d:0.9});}},
+ {t:"Si quien causó el daño no lo reconoce, si la persona dañada no quiere participar o si no hay una reparación posible, el caso sigue la vía disciplinaria del Plan de Convivencia, y se trabaja con cada parte por separado.",draw:h=>{h.title("Los cinco filtros");["1. Naturaleza del hecho","2. Seguridad","3. Reconocimiento","4. Voluntariedad","5. Reparabilidad"].forEach((s,k)=>h.box(60,75+k*72,300,56,{text:s,size:18,fill:k>=2?"#fff3cd":"#fff"}));h.box(520,105,240,90,{fill:"#6A1B9A",tc:"#fff",text:"Derivar a la Defensoría en 24 horas"});[247,319,391].forEach((y,k)=>h.arrow(360,y,520,300,{color:"#b8860b",d:0.3+k*0.3}));h.box(520,255,240,100,{fill:"#fff3cd",stroke:"#b8860b",text:"Vía disciplinaria + trabajo por separado",d:1.2});}},
+ {t:"Si el caso pasa los cinco filtros, la escuela puede repararlo con un círculo o una conferencia restaurativa. El caso de Mayra pasó los cinco.",draw:h=>{h.title("Los cinco filtros");["1. Naturaleza del hecho","2. Seguridad","3. Reconocimiento","4. Voluntariedad","5. Reparabilidad"].forEach((s,k)=>h.box(60,75+k*72,300,56,{text:s,size:18,fill:"#e5f4e4",stroke:"#2E7D32",d:0.1+k*0.25}));h.arrow(210,420,210,440,{color:"#2E7D32"});h.box(450,170,310,120,{fill:"#2E7D32",stroke:"#2E7D32",tc:"#fff",text:"Círculo o conferencia restaurativa",size:22,d:1.5});h.arrow(360,230,450,230,{color:"#2E7D32",d:1.4});}}]},
+cap4:{titulo:"La palabra que repara",scenes:[
+ {t:"Iván dice «perdón», pero mirando a la maestra. Repite lo que el adulto quiere oír. Es un enunciado vacío: no habla en nombre propio.",draw:h=>{h.title("Decir no es lo mismo que responder");h.kid(250,300,{label:"Iván",color:"#C62828",s:1.4,d:0});h.kid(560,300,{label:"Maestra",color:"#37474F",s:1.6,d:0});h.kid(420,330,{label:"Santiago",color:"#1565C0",mood:"sad",s:1.1,d:0});h.bubble(150,90,200,"Perdón...",{d:0.4});h.arrow(330,220,500,240,{dash:"8 8",d:0.8,label:"habla para la maestra"});}},
+ {t:"Responder es otra cosa: Iván mira a Santiago y dice lo que hizo y lo que causó. Ahora hay enunciación, alguien que asume su acto.",draw:h=>{h.title("Decir no es lo mismo que responder");h.kid(270,300,{label:"Iván",color:"#C62828",s:1.4});h.kid(530,300,{label:"Santiago",color:"#1565C0",s:1.4});h.bubble(110,70,300,"Te escondí la mochila y te hice llorar. Mañana te la cuido.",{d:0.4});h.arrow(340,280,460,280,{color:"#1565C0",d:1.0,label:"habla PARA Santiago"});}},
+ {t:"La escalera de la responsabilidad muestra el recorrido. Se empieza muchas veces negando: «yo no fui», «fue sin querer», «él empezó».",draw:h=>{h.title("La escalera de la responsabilidad");const S=["«Yo no fui»","«Fue sin querer»","«Él empezó»","«Sí, lo hice»","«Lo hice y le dolió»","«Lo reparo así»"];S.forEach((s,k)=>h.box(40+k*122,370-k*55,118,52,{text:s,size:15,fill:k<3?"#fde3e3":"#fff",d:k<3?0.3+k*0.5:-1,stroke:k<3?"#C62828":"#1565C0"}));}},
+ {t:"El adulto no empuja ni castiga cada escalón. Pregunta y espera, hasta que el niño pueda decir: lo hice, le dolió y voy a repararlo así. Esa es la palabra que repara.",draw:h=>{h.title("La escalera de la responsabilidad");const S=["«Yo no fui»","«Fue sin querer»","«Él empezó»","«Sí, lo hice»","«Lo hice y le dolió»","«Lo reparo así»"];S.forEach((s,k)=>h.box(40+k*122,370-k*55,118,52,{text:s,size:15,fill:k>=3?"#1565C0":"#fde3e3",tc:k>=3?"#fff":"#1d2433",stroke:k<3?"#C62828":"#1565C0",d:k>=3?0.3+(k-3)*0.6:-1}));h.kid(720,60,{color:"#2E7D32",s:0.9,d:2.1});}}]},
+cap5:{titulo:"El semáforo de la calma",scenes:[
+ {t:"Nadie puede escuchar ni hablar en nombre propio mientras su cuerpo está en alarma. Por eso el libro usa el semáforo de la calma.",draw:h=>{h.title("El semáforo de la calma");h.box(330,70,140,350,{fill:"#263238",stroke:"#263238",r:30});[["#C62828",140],["#F9A825",245],["#2E7D32",350]].forEach((c,k)=>h.circ(400,c[1],42,{fill:"#455a64",d:-1}));}},
+ {t:"Rojo: el cuerpo está en alarma. Hay gritos, llanto o ganas de seguir peleando. No se habla del hecho: se separa, se cuida y se ofrece agua y un lugar tranquilo.",draw:h=>{h.title("Rojo: cuerpo en alarma");h.box(330,70,140,350,{fill:"#263238",stroke:"#263238",r:30});h.circ(400,140,42,{fill:"#C62828",d:0.2});h.circ(400,245,42,{fill:"#455a64"});h.circ(400,350,42,{fill:"#455a64"});h.box(500,110,270,180,{stroke:"#C62828",text:"No se habla del hecho. Separar, cuidar, agua, lugar tranquilo.",d:0.6});}},
+ {t:"Amarillo: el cuerpo está más tranquilo. El niño puede sentarse y responder preguntas simples. Es momento de una conversación breve y por separado.",draw:h=>{h.title("Amarillo: cuerpo más tranquilo");h.box(330,70,140,350,{fill:"#263238",stroke:"#263238",r:30});h.circ(400,140,42,{fill:"#455a64"});h.circ(400,245,42,{fill:"#F9A825",d:0.2});h.circ(400,350,42,{fill:"#455a64"});h.box(500,170,270,160,{stroke:"#F9A825",text:"Conversación breve, por separado. Nombrar lo que siente.",d:0.6});}},
+ {t:"Verde: el cuerpo está disponible. Puede escuchar al otro sin interrumpir. Solo ahora se hace el círculo o la conferencia, a veces al día siguiente.",draw:h=>{h.title("Verde: cuerpo disponible");h.box(330,70,140,350,{fill:"#263238",stroke:"#263238",r:30});h.circ(400,140,42,{fill:"#455a64"});h.circ(400,245,42,{fill:"#455a64"});h.circ(400,350,42,{fill:"#2E7D32",d:0.2});h.box(500,270,270,140,{stroke:"#2E7D32",text:"Ahora sí: círculo o conferencia.",d:0.6});}},
+ {t:"Una regla de dos niveles ordena el capítulo: la neurociencia describe las condiciones del cuerpo; la decisión de responder sigue siendo del sujeto. El cerebro explica cuándo hablar, no excusa lo que se hizo.",draw:h=>{h.title("La regla de dos niveles");h.box(60,110,320,240,{fill:"#e0f2f1",stroke:"#00838F",text:"Neurociencia: describe las condiciones (cuándo y cómo hablar)",d:0.2});h.box(420,110,320,240,{fill:"#e3ecf9",stroke:"#1565C0",text:"El sujeto: decide y responde por lo que hizo",d:0.8});h.txt(400,400,"Las condiciones no excusan la responsabilidad",{size:20,fill:"#00838F",d:1.4});}}]},
+cap6:{titulo:"El ambiente que previene",scenes:[
+ {t:"Montessori observó que muchas conductas que los adultos llaman maldad son defensas ante un ambiente que no está hecho para los niños.",draw:h=>{h.title("El ambiente también educa");h.box(80,110,280,260,{fill:"#f2f2f2",stroke:"#888",text:"Aula desordenada, todo depende del adulto",d:0.2});h.arrow(360,240,440,240,{d:0.7});h.box(440,110,280,260,{fill:"#eef6e4",stroke:"#558B2F",text:"Aula preparada: cada cosa en su lugar, a la altura del niño",d:1.0});}},
+ {t:"El libro toma cinco principios: un ambiente preparado; libertad con orden; sin premios ni castigos; el control del error en el ambiente; y un adulto que observa y se retira.",draw:h=>{h.title("Cinco principios montessorianos");h.circ(400,250,70,{fill:"#558B2F",text:"Convivencia",size:18});const P=["Ambiente preparado","Libertad con orden","Sin premios ni castigos","El error se corrige en el ambiente","Adulto que observa"];P.forEach((s,k)=>{const a=-Math.PI/2+k*2*Math.PI/5,x=400+215*Math.cos(a),y=250+160*Math.sin(a);h.box(x-95,y-35,190,70,{text:s,size:16,d:0.3+k*0.45});});}},
+ {t:"Cada vez que el adulto ayuda al niño sin necesidad, obstaculiza su crecimiento. En un conflicto, resolver todo por los niños les quita la oportunidad de aprender a resolverlo.",draw:h=>{h.title("El adulto que se retira");h.kid(250,300,{color:"#558B2F",s:1.3,d:0});h.kid(400,300,{color:"#F9A825",s:1.3,d:0});h.kid(620,280,{color:"#37474F",s:1.7,label:"Maestra",d:0});h.bubble(170,110,320,"¿Qué podemos hacer para arreglarlo?",{d:0.4});h.arrow(580,260,520,260,{dash:"6 6",d:1.0,label:"observa"});}}]},
+cap7:{titulo:"Las preguntas restaurativas",scenes:[
+ {t:"Las prácticas restaurativas van de lo más informal a lo más formal. Se empieza por lo pequeño y se sube solo cuando hace falta.",draw:h=>{h.title("Del pasillo a la conferencia");const S=["Frases afectivas","Preguntas breves","Pequeña reunión","Círculo","Conferencia"];S.forEach((s,k)=>h.box(30+k*150,330-k*55,140,60,{text:s,size:16,fill:k===1?"#AD1457":"#fff",tc:k===1?"#fff":"#1d2433",d:0.2+k*0.45}));h.arrow(40,420,760,150,{dash:"6 8",d:2.4,label:"más formal",color:"#AD1457"});}},
+ {t:"Para quien causó el daño: ¿qué pasó?, ¿qué estabas pensando?, ¿qué has pensado desde entonces?, ¿a quién afectó lo que hiciste?, ¿qué necesitas hacer para reparar?",draw:h=>{h.title("Preguntas para quien causó el daño");["¿Qué pasó?","¿Qué estabas pensando?","¿Qué has pensado desde entonces?","¿A quién afectó y cómo?","¿Qué necesitas hacer para reparar?"].forEach((s,k)=>h.box(150,75+k*72,500,58,{text:s,size:20,d:0.2+k*0.6}));}},
+ {t:"Para quien recibió el daño: ¿qué pensaste cuando pasó?, ¿qué impacto ha tenido en ti?, ¿qué fue lo más difícil?, ¿qué se debe hacer para reparar?",draw:h=>{h.title("Preguntas para quien recibió el daño");["¿Qué pensaste cuando pasó?","¿Qué impacto ha tenido en ti?","¿Qué fue lo más difícil?","¿Qué se debe hacer para reparar?"].forEach((s,k)=>h.box(150,90+k*80,500,62,{text:s,size:20,fill:"#fce4ef",d:0.2+k*0.6}));}},
+ {t:"Observe que ninguna empieza con «¿por qué?». Esa pregunta suena a acusación y lleva a defenderse. «¿Qué pensabas?» pregunta lo mismo y deja al niño en el lugar de quien piensa.",draw:h=>{h.title("Sin «¿por qué?»");h.box(80,140,280,140,{fill:"#eee",stroke:"#888",text:"¿Por qué lo hiciste?",size:24,d:0.2});h.raw((g,el)=>{el("line",{x1:90,y1:150,x2:350,y2:270,stroke:"#C62828","stroke-width":8});},0.8);h.box(440,140,280,140,{fill:"#AD1457",stroke:"#AD1457",tc:"#fff",text:"¿Qué estabas pensando?",size:24,d:1.2});}}]},
+cap8:{titulo:"El círculo de aula",scenes:[
+ {t:"En el círculo, todos se sientan en ronda, también la maestra. Nadie está adelante ni atrás.",draw:h=>{h.title("El círculo de aula");for(let k=0;k<10;k++){const a=k*2*Math.PI/10,x=400+170*Math.cos(a),y=250+140*Math.sin(a);h.kid(x,y+20,{color:k===0?"#37474F":["#F9A825","#1565C0","#C62828","#2E7D32"][k%4],s:0.8,d:0.1+k*0.12});}}},
+ {t:"Habla solo quien tiene el objeto de la palabra. Los demás escuchan sin interrumpir. Cada uno puede pasar su turno.",draw:h=>{h.title("El objeto de la palabra");for(let k=0;k<10;k++){const a=k*2*Math.PI/10,x=400+170*Math.cos(a),y=250+140*Math.sin(a);h.kid(x,y+20,{color:k===0?"#37474F":["#F9A825","#1565C0","#C62828","#2E7D32"][k%4],s:0.8});}h.raw((g,el)=>{const c=el("circle",{r:14,fill:"#F9A825",stroke:"#8a5a00","stroke-width":3},g);const am=el("animateMotion",{dur:"8s",repeatCount:"indefinite",path:"M570,270 A170,140 0 1,1 569.9,270"},c);},0.2);}},
+ {t:"El guion tiene seis momentos: apertura, acuerdos, una ronda para presentarse, las rondas centrales, una ronda de compromisos y el cierre.",draw:h=>{h.title("Guion del círculo");["Apertura","Acuerdos","Ronda de presentación","Rondas centrales","Compromisos","Cierre"].forEach((s,k)=>{const a=-Math.PI/2+k*2*Math.PI/6,x=400+220*Math.cos(a),y=250+150*Math.sin(a);h.circ(x,y,58,{fill:"#F9A825",tc:"#1d2433",text:(k+1)+". "+s,size:15,d:0.2+k*0.45});});}},
+ {t:"Si en un círculo un estudiante cuenta algo que hace pensar en violencia en su casa o violencia sexual, no se profundiza delante del curso. Se agradece, se cierra y se habla después a solas y con la dirección.",draw:h=>{h.title("Alto: esto se deriva");h.box(150,120,500,220,{fill:"#fde3e3",stroke:"#C62828",text:"No profundizar delante del curso. Agradecer, cerrar y hablar a solas. Avisar a la dirección ese mismo día.",size:22,d:0.2});}}]},
+cap9:{titulo:"La conferencia y el acuerdo",scenes:[
+ {t:"La conferencia tiene tres tiempos. Antes: reuniones previas por separado con cada estudiante y su familia. Es la fase más importante.",draw:h=>{h.title("Antes, durante y después");["Antes: reuniones previas","Durante: el encuentro","Después: seguimiento"].forEach((s,k)=>h.box(40+k*250,170,230,110,{text:s,fill:k===0?"#4527A0":"#fff",tc:k===0?"#fff":"#1d2433",d:k===0?0.2:-1}));h.arrow(270,225,290,225,{});h.arrow(520,225,540,225,{});}},
+ {t:"Durante el encuentro hay cinco momentos: reunión y normas, narrativa, emociones, entendimiento y acuerdo.",draw:h=>{h.title("Los cinco momentos del encuentro");["Reunión","Narrativa","Emociones","Entendimiento","Acuerdo"].forEach((s,k)=>{h.circ(110+k*145,240,58,{fill:"#4527A0",text:s,size:16,d:0.2+k*0.5});if(k<4)h.arrow(168+k*145,240,195+k*145,240,{d:0.4+k*0.5});});}},
+ {t:"Reparar no es solo pagar. Hay cuatro formas que se combinan: material, simbólica, conductual y comunitaria.",draw:h=>{h.title("Cuatro formas de reparar");[["Material","Devolver o reponer"],["Simbólica","Disculpa en nombre propio"],["Conductual","Cambiar una conducta"],["Comunitaria","Hacer algo por el curso"]].forEach((p,k)=>h.box(40+(k%2)*370,90+Math.floor(k/2)*170,350,150,{text:p[0]+": "+p[1],fill:"#ede7f6",d:0.2+k*0.5}));}},
+ {t:"En el caso de Mayra: Brayan aporta 150 bolivianos, ganados ayudando a su tía en la feria, y su familia completa el arreglo. Daniela borra la foto y pide disculpas en el grupo. Los dos preparan una presentación para el curso sobre lo que no se comparte en las redes. Brayan se compromete a no tomar objetos de nadie «de broma». La profesora revisa el acuerdo en un mes.",draw:h=>{h.title("El acuerdo de Mayra");h.kid(110,300,{label:"Mayra",color:"#1565C0",s:1.3});h.box(220,62,540,62,{text:"Material: Brayan aporta 150 Bs.; su familia completa",size:17,d:0.3});h.box(220,134,540,62,{text:"Simbólica: Daniela borra la foto y pide disculpas",size:17,d:0.8});h.box(220,206,540,62,{text:"Comunitaria: presentación al curso sobre las redes",size:17,d:1.3});h.box(220,278,540,62,{text:"Conductual: no tomar objetos «de broma»",size:17,d:1.8});h.box(220,350,540,62,{fill:"#4527A0",tc:"#fff",text:"Seguimiento: revisión en un mes",size:17,d:2.3});}}]},
+cap10:{titulo:"El director como garante",scenes:[
+ {t:"Lo restaurativo no puede depender del entusiasmo de unos pocos docentes. El director lo sostiene como un sistema de toda la escuela.",draw:h=>{h.title("Un sistema, no un entusiasmo");h.kid(400,250,{label:"Director",color:"#37474F",s:1.6,d:0.1});["Plan de Convivencia","Equipo formado","Ruta clara","Registro","Evaluación anual"].forEach((s,k)=>{const a=-Math.PI/2+k*2*Math.PI/5,x=400+250*Math.cos(a),y=245+165*Math.sin(a);h.box(x-90,y-32,180,64,{text:s,size:17,d:0.4+k*0.45});});}},
+ {t:"La ley obliga a cada escuela a tener un Plan de Convivencia y permite incluir en él procedimientos alternativos para resolver conflictos. Ahí se escribe la ruta restaurativa.",draw:h=>{h.title("La base legal");h.box(120,100,560,120,{fill:"#eceff1",text:"Ley 548, art. 152: Plan de Convivencia obligatorio",d:0.2});h.arrow(400,220,400,270,{d:0.6});h.box(120,270,560,120,{fill:"#37474F",tc:"#fff",text:"Inciso III f): procedimientos alternativos para resolver conflictos",d:0.9});}},
+ {t:"El ciclo se repite cada año: planificar, formar, aplicar, registrar y evaluar con indicadores.",draw:h=>{h.title("El ciclo anual");["Planificar","Formar","Aplicar","Registrar","Evaluar"].forEach((s,k)=>{const a=-Math.PI/2+k*2*Math.PI/5,x=400+170*Math.cos(a),y=250+150*Math.sin(a);h.circ(x,y,55,{fill:"#37474F",text:s,size:17,d:0.2+k*0.4});const a2=a+2*Math.PI/5,x2=400+170*Math.cos(a2),y2=250+150*Math.sin(a2);h.arrow(x+(x2-x)*0.38,y+(y2-y)*0.38,x+(x2-x)*0.62,y+(y2-y)*0.62,{d:0.4+k*0.4});});}}]},
+cap11:{titulo:"Familias que reparan",scenes:[
+ {t:"Cuando una familia se entera de que su hijo fue dañado, siente rabia y miedo. Cuando se entera de que su hijo dañó a otro, siente vergüenza y ganas de defenderlo.",draw:h=>{h.title("Dos reacciones humanas");h.box(60,110,320,220,{fill:"#fde3e3",stroke:"#C62828",text:"Mi hijo fue dañado: rabia y miedo",d:0.2});h.box(420,110,320,220,{fill:"#fff3e0",stroke:"#D84315",text:"Mi hijo dañó: vergüenza y ganas de defenderlo",d:0.8});}},
+ {t:"En casa, la familia puede ayudar así: escuchar antes de juzgar, nombrar lo que siente, ayudar a pensar en el otro, acompañar el acuerdo y hablar con la escuela.",draw:h=>{h.title("Lo que la familia puede hacer");["Escuchar antes de juzgar","Nombrar lo que siente","Pensar en el otro","Acompañar el acuerdo","Hablar con la escuela"].forEach((s,k)=>h.box(170,70+k*74,460,58,{text:(k+1)+". "+s,fill:"#fbe9e7",d:0.2+k*0.5}));}},
+ {t:"«Si le pegan, que pegue» mantiene el ciclo de la violencia. Defenderse es buscar a un adulto, decir no con firmeza y alejarse.",draw:h=>{h.title("Mito y evidencia");h.box(60,120,320,200,{fill:"#eee",stroke:"#888",text:"Mito: «Si le pegan, que pegue»",size:22,d:0.2});h.box(420,120,320,200,{fill:"#D84315",stroke:"#D84315",tc:"#fff",text:"Buscar a un adulto, decir no y alejarse",size:22,d:0.9});}}]},
+cap12:{titulo:"Niñas y niños que cuidan el lazo",scenes:[
+ {t:"Los delegados de convivencia ayudan a sus compañeros a calmarse y a buscar a un adulto. Previenen y acompañan; no resuelven casos graves.",draw:h=>{h.title("El delegado de convivencia");h.kid(260,290,{label:"Delegada",color:"#0277BD",s:1.4,d:0.1});h.kid(400,310,{color:"#F9A825",mood:"sad",s:1,d:0.4});h.kid(600,280,{label:"Maestra",color:"#37474F",s:1.6,d:0.8});h.arrow(430,300,550,290,{d:1.2,label:"busca a un adulto",color:"#0277BD"});}},
+ {t:"Si una foto de un compañero circula en el grupo del curso: no la compartas, no te rías, escríbele algo amable y avisa a un adulto de confianza.",draw:h=>{h.title("Si circula una foto en el grupo");["No la compartas","No te rías ni reacciones","Escríbele algo amable","Avisa a un adulto de confianza"].forEach((s,k)=>h.box(170,80+k*85,460,66,{text:s,size:21,fill:k===3?"#0277BD":"#e1f5fe",tc:k===3?"#fff":"#1d2433",d:0.2+k*0.6}));}},
+ {t:"Ningún niño debe guardar un secreto que lo ponga en riesgo a él o a otro. Contar no es acusar: es cuidar.",draw:h=>{h.title("Contar es cuidar");h.box(150,140,500,170,{fill:"#0277BD",stroke:"#0277BD",tc:"#fff",text:"Contar no es acusar: es cuidar",size:30,d:0.3});}}]}
+};</script>
+<script>
+(function(){
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* animaciones */
+$$(".player").forEach(p=>{const id=p.dataset.cap,a=ANIMS[id];if(!a)return;a.color=getComputedStyle(p.closest(".chapter")).getPropertyValue("--c").trim()||"#1565C0";$(".atitle",p).textContent=a.titulo;ANIM_PLAY(p,a);});
+/* videos: se cargan solo al pulsar */
+$$(".yt").forEach(b=>b.addEventListener("click",()=>{const f=document.createElement("iframe");f.src=b.dataset.src;f.title=b.dataset.title;f.allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";f.allowFullscreen=true;b.replaceWith(f);}));
+/* copiar enlace */
+const toast=$(".toast");function say(t){toast.textContent=t;toast.classList.add("show");clearTimeout(say.t);say.t=setTimeout(()=>toast.classList.remove("show"),2200);}
+$$(".share").forEach(b=>b.addEventListener("click",async()=>{const url=location.href.split("#")[0]+"#"+b.dataset.cap;try{if(navigator.share&&matchMedia("(pointer:coarse)").matches){await navigator.share({title:document.title,url});return;}await navigator.clipboard.writeText(url);b.classList.add("ok");say("Enlace copiado");setTimeout(()=>b.classList.remove("ok"),1800);}catch(e){prompt("Copie el enlace:",url);}}));
+/* llegada desde un QR */
+function arrive(){const m=/^#cap(\d+)$/.exec(location.hash);if(!m)return;const s=document.getElementById("cap"+m[1]);if(!s)return;s.classList.remove("arrived");void s.offsetWidth;s.classList.add("arrived");}
+window.addEventListener("hashchange",arrive);arrive();
+/* buscador */
+const q=$("#q"),empty=$(".empty");if(q)q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");let n=0;$$(".chapter").forEach(s=>{const ok=!v||s.dataset.search.normalize("NFD").replace(/[̀-ͯ]/g,"").includes(v);s.hidden=!ok;if(ok)n++;});$$(".part").forEach(p=>p.hidden=!$$(".chapter",p).some(s=>!s.hidden));empty.style.display=n?"none":"block";if(v&&n){const f=$$(".chapter").find(s=>!s.hidden);}});
+if(q)q.addEventListener("keydown",e=>{if(e.key==="Enter"){const f=$$(".chapter").find(s=>!s.hidden);if(f)f.scrollIntoView();}});
+/* tema claro / oscuro */
+const root=document.documentElement,tb=$("#theme");const saved=localStorage.getItem("rcp-theme");if(saved)root.dataset.theme=saved;
+function icon(){const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;tb.textContent=dark?"☀":"☾";tb.setAttribute("aria-label",dark?"Usar tema claro":"Usar tema oscuro");}
+tb.addEventListener("click",()=>{const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;root.dataset.theme=dark?"light":"dark";localStorage.setItem("rcp-theme",root.dataset.theme);icon();});icon();
+/* barra de progreso */
+const pr=$(".progress");addEventListener("scroll",()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";},{passive:true});
+})();
+</script>
+</body>
+</html>
